@@ -1,0 +1,12 @@
+name = "cupboard-1.21.1-3.9"
+filename = "cupboard-1.21.1-3.9.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "1382537204"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 326652
+file-id = 8481114

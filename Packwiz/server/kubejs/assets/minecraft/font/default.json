@@ -1,0 +1,13 @@
+{
+	"providers": [
+		{
+			"type": "bitmap",
+			"file": "minecraft:font/logo.png",
+			"ascent": 0,
+			"height": 30,
+			"chars": [
+				"\u0481"
+			]
+		}
+	]
+}

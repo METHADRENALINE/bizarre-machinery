@@ -1,0 +1,12 @@
+name = "catalogue-neoforge-1.21.1-1.11.2"
+filename = "catalogue-neoforge-1.21.1-1.11.2.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "3329807613"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 459701
+file-id = 6926815

@@ -1,0 +1,13 @@
+name = "Bizarre Machinery Server"
+author = "METHADRENALINE Group"
+version = "1.6.0-alpha"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "acb3c6b4abba849390dce5c8bae0e1405eb056aaec15eb9a0d333fc91003a40d"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

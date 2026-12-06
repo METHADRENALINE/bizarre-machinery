@@ -1,0 +1,13 @@
+name = "Bizarre Machinery Client"
+author = "METHADRENALINE Group"
+version = "1.6.0-alpha"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "27f3f7efcf7718890cb2732ff317ff9f1d34d97ff458631616779fcc84a8153c"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

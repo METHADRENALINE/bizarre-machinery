@@ -1,0 +1,12 @@
+name = "betterfpsdist-1.21.1-6.1"
+filename = "betterfpsdist-1.21.1-6.1.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "142334810"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 551520
+file-id = 8319712

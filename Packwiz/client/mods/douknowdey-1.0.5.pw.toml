@@ -1,0 +1,8 @@
+name = "douknowdey-1.0.5"
+filename = "douknowdey-1.0.5.jar"
+side = "client"
+
+[download]
+url = "https://github.com/wechirok/do-u-know-de-y/releases/download/v1.0.5/douknowdey-1.0.5.jar"
+hash-format = "sha256"
+hash = "8ff5ae4b460c30974d2ea8da2fcef77a907f5172a1225f5462523841ab12336f"

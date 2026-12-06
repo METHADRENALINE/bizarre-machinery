@@ -1,0 +1,12 @@
+name = "structureessentials-1.21.1-5.0"
+filename = "structureessentials-1.21.1-5.0.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "608980435"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 832882
+file-id = 7962596

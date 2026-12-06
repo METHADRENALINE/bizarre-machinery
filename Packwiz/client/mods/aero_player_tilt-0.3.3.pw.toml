@@ -1,0 +1,12 @@
+name = "aero_player_tilt-0.3.3"
+filename = "aero_player_tilt-0.3.3.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "376247084"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1681706
+file-id = 9943834

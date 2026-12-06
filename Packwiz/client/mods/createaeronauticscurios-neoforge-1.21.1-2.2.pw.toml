@@ -1,0 +1,12 @@
+name = "createaeronauticscurios-neoforge-1.21.1-2.2"
+filename = "createaeronauticscurios-neoforge-1.21.1-2.2.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "3016144942"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1532334
+file-id = 8547039

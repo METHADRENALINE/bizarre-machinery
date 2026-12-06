@@ -1,0 +1,726 @@
+{
+  "archive": "https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.6.0-alpha",
+  "files": [
+    {
+      "path": "mods/bizarre-cape-1.0.0.jar",
+      "entry": "minecraft/mods/bizarre-cape-1.0.0.jar",
+      "sha256": "b520b7e56f0b34f9586b38f05407906dc0cab3a7e13647f04754ab76cf6b2385"
+    },
+    {
+      "path": "mods/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-42.jar",
+      "entry": "minecraft/mods/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-42.jar",
+      "sha256": "297b8e3eac945aad7d20fea3c6ae40212cad643ad381daab6d7c0873ec187d0f"
+    },
+    {
+      "path": "mods/paucal-0.7.1-pre-27+1.21.1-neoforge.jar",
+      "entry": "minecraft/mods/paucal-0.7.1-pre-27+1.21.1-neoforge.jar",
+      "sha256": "4be89c91385ffaecb5a0cc405d644dc7387c6f05705630b26df333a226ffae08"
+    },
+    {
+      "path": "mods/shatteredislands-1.0.0.jar",
+      "entry": "minecraft/mods/shatteredislands-1.0.0.jar",
+      "sha256": "bc4e3e1d05e17910f63f3c4fd532f415292f184f52ce61adc3076e8b3681fc78"
+    },
+    {
+      "path": "icon.png",
+      "entry": "minecraft/icon.png",
+      "sha256": "6f400afcc1702fcb496bea9541d605411bbb1b2c5d0259d00a389fcb2eae2aca"
+    },
+    {
+      "path": "servers.dat",
+      "entry": "minecraft/servers.dat",
+      "sha256": "b5bb789e39195b4a153f556afb8bfa4f60b5703b1ae2317376c952dc4e7981fc"
+    },
+    {
+      "path": "vista_ffmpeg_bin/ffmpeg",
+      "entry": "minecraft/vista_ffmpeg_bin/ffmpeg",
+      "sha256": "1a03326eb8e9e6c163d2036796bf931b86306d68e03d96d60e40b0c0e168c7e4"
+    },
+    {
+      "path": "vista_ffmpeg_bin/ffmpeg.exe",
+      "entry": "minecraft/vista_ffmpeg_bin/ffmpeg.exe",
+      "sha256": "6a3aca00773d9c41e012b9ae7005d042df5681e7f9cc732be7672915073461bb"
+    },
+    {
+      "path": "vista_ffmpeg_bin/ffprobe",
+      "entry": "minecraft/vista_ffmpeg_bin/ffprobe",
+      "sha256": "f0780c28146f711f877c36af0d4d766979f8f2464d0d0433a573672d37a77c11"
+    },
+    {
+      "path": "vista_ffmpeg_bin/ffprobe.exe",
+      "entry": "minecraft/vista_ffmpeg_bin/ffprobe.exe",
+      "sha256": "30b5f413268d6e2394860d7195382a1ebd7fff49261d5705256de4b72f9aa61f"
+    },
+    {
+      "path": "kubejs/assets/minecraft/font/safei.ttf",
+      "entry": "minecraft/kubejs/assets/minecraft/font/safei.ttf",
+      "sha256": "7d38e5aa01a11de33caf1b09591cb9e38fe7c6c5950712b225d7503d9bca41b2"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/font/logo.png",
+      "entry": "minecraft/kubejs/assets/minecraft/textures/font/logo.png",
+      "sha256": "ac1894936df87f8c5a7ba2bac27ff885f4bf474c3e073d0422c2c1971ff9fd8f"
+    },
+    {
+      "path": "kubejs/assets/computercraft/textures/gui/term_font.png",
+      "entry": "minecraft/kubejs/assets/computercraft/textures/gui/term_font.png",
+      "sha256": "0b5d9e31c016a6c67329f8fa5ecb1363e1f79c60b28875bdb6c8717dd8bf7b9f"
+    },
+    {
+      "path": "kubejs/assets/bizzare_machinery/textures/item/honeycomb_mold.png",
+      "entry": "minecraft/kubejs/assets/bizzare_machinery/textures/item/honeycomb_mold.png",
+      "sha256": "512e286567647c76c814ea9ce79baa88b2ef76fa834342705cfa3483bde99e9c"
+    },
+    {
+      "path": "kubejs/assets/bizzare_machinery/textures/item/iron_dust.png",
+      "entry": "minecraft/kubejs/assets/bizzare_machinery/textures/item/iron_dust.png",
+      "sha256": "92ab71f67111b6f15191769db1b3745b6775ae1d79c2c8c28946a8bb861e2473"
+    },
+    {
+      "path": "config/modpack_defaults/config/lithium.properties",
+      "entry": "minecraft/config/modpack_defaults/config/lithium.properties",
+      "sha256": "91722c706f0ff1724a165d0488f2e5c565753625c8f5cf023770e6fe5bead07a"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/user_variables.db",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/user_variables.db",
+      "sha256": "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Cyberpunk2077/Cyberpunk_Lucyna-Kushinada.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Cyberpunk2077/Cyberpunk_Lucyna-Kushinada.ysm",
+      "sha256": "0ff0ebbe8591a59f1dee6dd320bdc9d67249fe24797f9c53a78fe998483245c8"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Cyberpunk2077/Cyberpunk_Rebecca.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Cyberpunk2077/Cyberpunk_Rebecca.ysm",
+      "sha256": "4e51bbed6c4896f6a257c49db44cd2167a84d4ca943a541a7b21b0f5a11b5932"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_DeadbyDaylight/DBD_Frank(zipver).zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_DeadbyDaylight/DBD_Frank(zipver).zip",
+      "sha256": "1db9976f248db28248aad960f110c74413def5d31873c0928ed465295d57180a"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_DeadbyDaylight/DBD_Frank.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_DeadbyDaylight/DBD_Frank.ysm",
+      "sha256": "ab4191735b1bb1dc42c28785f9957a9614977283653c3d56474941f58a5c868e"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Deltarune/Deltarune_Ralsei.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Deltarune/Deltarune_Ralsei.ysm",
+      "sha256": "fc709c4610c6548f203874f9222dd56ec15827c6dcdc39e8a663bbc697c8eb3f"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_DemonSlayer/DS_Nezuko.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_DemonSlayer/DS_Nezuko.ysm",
+      "sha256": "d99ba703469160a7889f1c1f0e891123f63bc22bc72350887a319ea5c04590de"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_DemonSlayer/DS_Zenitsu.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_DemonSlayer/DS_Zenitsu.ysm",
+      "sha256": "2b2de52a87380a1ce8a5e4678b17fdf802af66e6312c876dafbd9df1a1f2c362"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_monika_0.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_monika_0.zip",
+      "sha256": "a8adf6253217f57ce7f1691ab41574c7906fd987f92bdbe828d5d3d54c0c2a05"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_monika_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_monika_1.ysm",
+      "sha256": "3143e6c2cb112f2f5ebe1480458c15e815a17594abe1df40155493ff5d9f3ab4"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_natsuki.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_natsuki.zip",
+      "sha256": "9d9f3cf73ccde77f7fbb39edfd879010f20835c6747d0b3e2bd69d8eb1aa0ea0"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_sayori.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_sayori.zip",
+      "sha256": "45d0aba6343936f60ecddad4dd5e5c9ca88d7ba074c53b17758e08435e6db1f4"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_yuri.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_DokiDokiLiteratureClub/DDLC_yuri.zip",
+      "sha256": "e9994bef60a59e10123ceb38504d6bcd57e66ebfe0f937398b6253e17ffd1036"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_EldenRing/ER_Malenia.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_EldenRing/ER_Malenia.ysm",
+      "sha256": "27df28ac5ca2e9d7ec471f8d3c54a9660ec41b47e88d3aaa34a827923777f9e7"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Arlecchino.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Arlecchino.ysm",
+      "sha256": "48cf03bb96f8fc89b8110ad4055d167eb44ca05b386ae01045755237bacaec39"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Diluke.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Diluke.ysm",
+      "sha256": "0a4c44de33f6406f9cb9d331fc006bcacb3fecc6684aad3b00237e41f9684144"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Fatui-Cryo-Cicin-Mage.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Fatui-Cryo-Cicin-Mage.ysm",
+      "sha256": "e04cd65c7ebf7bb6894936e7d06f83e61b02379388ea727b4679fc5a6e28a6c2"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Furina.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Furina.ysm",
+      "sha256": "783ccbe37ba9d2faf6c02888b8021d9f8365e5bc76c67fcd97be8ca15423e566"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Furina_0.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Furina_0.ysm",
+      "sha256": "5f246e3d615ec8b0a79ce16944ae726c9ccec6900718660da258aaf6de0dd2d0"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Furina_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Furina_1.ysm",
+      "sha256": "94936ac3b8bee6b32f6d86436bc11e2bec40a5209a0e044c2247597afacc07f4"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Ganyu_0.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Ganyu_0.ysm",
+      "sha256": "1b2493e4c82b78c1adef093626c4432e337911788dc1b5b358a5cdaf50dad474"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Ganyu_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Ganyu_1.ysm",
+      "sha256": "80c936e2cf958ec66158552966dc939121b3f0b061bfe3ff32fba5456bbb9a89"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Ganyu_2.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Ganyu_2.ysm",
+      "sha256": "bba6ed71044d447e8aae46598b81351125fb020a86e85b7d4e85b7863297c598"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Hutao.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Hutao.ysm",
+      "sha256": "fa97bfac28eb41e32725e05b183d1d1009015f602da9b727ec40610de25cc4b6"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Junjin.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Junjin.ysm",
+      "sha256": "c372dc4bcc5711a5a70710906e8c75ddfd2730f5d61b8eabba3d121430db99b0"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Kazuha.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Kazuha.zip",
+      "sha256": "37538353f5be8611b1967df3618b0093b42e8e8345ec10c9794adf4c11aaccd5"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Keqing.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Keqing.ysm",
+      "sha256": "ce8b9fc047eb2b94b028006ba2573f867ef411e3c452bb02577a6a09e80aaa0c"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Klee.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Klee.ysm",
+      "sha256": "401e0051c992f150929db0667e390ed6aaae9b61c23c48ce23811a713b4ef052"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_La-Signora.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_La-Signora.ysm",
+      "sha256": "ee8cadc8a57a4a0c292f4fb813acc82587c74a6a10a30fd9984a82daac8cf34e"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Nahida.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Nahida.ysm",
+      "sha256": "8bb8e91bab559b1d23fafba68a6db24359633f5470d6594f4af8ab195e05793e"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Navia.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Navia.ysm",
+      "sha256": "d57573cade1164974f7258b85f0904f17a3c4262e8a5b6a085a3c66ecc173aca"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Nilou.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Nilou.ysm",
+      "sha256": "eef08b493decfb08fee43a22dfd2b922a3ef8c8864dff9ae71846a07798e6bce"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Noelle_6.4.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Noelle_6.4.ysm",
+      "sha256": "cf46814048eb8c514e569a6d9585c88c8f32fc516101ee18df079c63fa1a4504"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Paimon.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Paimon.ysm",
+      "sha256": "dec249ae073f05701d44672eb03eda99147a8924a50672a2e590f7fda0e0a47c"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_qz_yg.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_qz_yg.ysm",
+      "sha256": "78b9dcf3d43687304c7e7e7ffd1a860b2755d5703a3a761dd86f5f00caa615fd"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Raiden-Shogun.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Raiden-Shogun.ysm",
+      "sha256": "38bbc6a3a7c50b660a51cf9627dc781138c6a8b16cae976f3c94da9468e3c484"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Raiden-Shogun_v3.0.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Raiden-Shogun_v3.0.ysm",
+      "sha256": "8c3e9b4e424c8f4bd3b3c1da3319b07302ba32433c7c41486262a3b14b53bfbd"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Raiden-Shogun_v4.0.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Raiden-Shogun_v4.0.ysm",
+      "sha256": "d29d410af287a2a8b9dab264c662b8a0a50b255fa646db64efde7f700c9a20c2"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Rosaria_0.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Rosaria_0.zip",
+      "sha256": "4bda3cb317d0e99d97889a0dd6f30a4cc48cdaaa790edae09cc0beee6f50d03a"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Rosaria_1.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Rosaria_1.zip",
+      "sha256": "1397615a25f60325ca0c6093f86cc94093f4daba1fd76c753f95a178b44aa118"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Shenhe.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Shenhe.ysm",
+      "sha256": "b0fbebce4d930206b62df542585466a84e8c3226b8e3555aab9beadfddfb6127"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Wanderer.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Wanderer.zip",
+      "sha256": "48f443a73494cd456c50f4aa3ce8cf252e6501bc667967f3a5ee4d9843eb5dc9"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Xiangling.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Xiangling.ysm",
+      "sha256": "8eff184cf6ea47f7cc10258f06679084fb12808fcc5f91695ebf48fc43bfa576"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Xianyun.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Xianyun.ysm",
+      "sha256": "0016b2947cdc1ae812d0f4636afe76908b302e10fd9977717d4407fcfc495b4e"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Yae-Sakura.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Yae-Sakura.ysm",
+      "sha256": "4262bc9dd5196e53b2e71323049fa8c87e9e26e6dc0b6807d02b83ca1e08aa07"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_YaoYao.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_YaoYao.ysm",
+      "sha256": "a57a8b5311627e8d2f32a3ec1ea249eeed872e70e0a18ee314158a8532c25e61"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Yip-Gaming.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Yip-Gaming.ysm",
+      "sha256": "2fee471ea1223d5df085c9cf7c8a091a9ee1f40e6dccc13f4e30d2cab90f56c5"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Yomiya.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_GenshinImpact/GI_Yomiya.ysm",
+      "sha256": "c3720697a6f5afcc5b388493dd246c87bcad1be73bec03ebc99dfeb45278c8f6"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Helltaker/Hell_Cerberus_x1.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Helltaker/Hell_Cerberus_x1.zip",
+      "sha256": "b920a9d0fc53bbcf514b97e2e786dd07d41d5f5ac9a0a4ac0346871f72535c29"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Helltaker/Hell_Cerberus_x3.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Helltaker/Hell_Cerberus_x3.zip",
+      "sha256": "cde24bb60ef802671d0b631dce02d02d33cbe7b46549b361369d0d9fa52c7c7b"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_InitialD/InitialD_Toyota-AE86.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_InitialD/InitialD_Toyota-AE86.zip",
+      "sha256": "472a686dba07d9b1d95cc467c81514eb503a7ff445fd689f4d4d478f4aff4cad"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Invincible/Invincible_Tech-Jacket.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Invincible/Invincible_Tech-Jacket.ysm",
+      "sha256": "de2137f52c4d8974169c476498b6dd4e8b68e32970028d1f4cd4789f38fd2b1c"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Meme/Brainrot_Tralalero-Tralala.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Meme/Brainrot_Tralalero-Tralala.ysm",
+      "sha256": "fe7f13f89987a45a52c7d391a54c558d5c968229a1570a06dc2b817b2eb8e9a0"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Meme/Cursed_default_boy-ride-wine_fox_jk(motobike).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Meme/Cursed_default_boy-ride-wine_fox_jk(motobike).ysm",
+      "sha256": "20ad12b7ff1237e16b2a519553c7e6b986cea04b8abd806b69030f4594de3e39"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Meme/Cursed_default_boy-ride-wine_fox_jk.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Meme/Cursed_default_boy-ride-wine_fox_jk.ysm",
+      "sha256": "e7c8b279a6578dfcaf0a88fddb61dd9415e1690733f7849f0bba7324eff90518"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Bananacat.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Bananacat.zip",
+      "sha256": "33db048fe7c4886acf60d78ea33031684030b3ba6bb3ac9007c8124ad8ac41a8"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Helikopter-Steve.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Helikopter-Steve.ysm",
+      "sha256": "2a902cff754aecef73a1320e45250edefd0e5b539e6f1fd29d40586591501a2b"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Uia-cat_0.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Uia-cat_0.ysm",
+      "sha256": "b872d8f32712fe285e0ac6b1a284e399255cc08b56d688d419acb2ae34940414"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Uia-cat_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Uia-cat_1.ysm",
+      "sha256": "702952d56887dcc661bfc01409a77bf109a3947867041aa2ceb95f8d78dd88d2"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Uia-cat_2.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_Uia-cat_2.ysm",
+      "sha256": "55e5c414c1945faf7fce84632df6d296418722412d7f3baa5ae4b997ddb18305"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_圆头耄耋.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Meme/Meme_圆头耄耋.zip",
+      "sha256": "b1746f9e50e9b13f252b00a9314a82142a543c47cb2fc8e175bd21d02c4551dc"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_MiSide/MiSide_Cappie(Cooler_Mita)_v1.0.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_MiSide/MiSide_Cappie(Cooler_Mita)_v1.0.ysm",
+      "sha256": "a3a4b3a5e88465bb0ab6abf7cc07836a7942e54133d80d61cb083c002a576125"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Madara(zipver).zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Madara(zipver).zip",
+      "sha256": "a8f5bc1f1451c3af5dc0c80d1a61023cb31b695dcf522c3fc07a9b784e6928fb"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Madara.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Madara.ysm",
+      "sha256": "d493b2424353325021b886cb9d0b60782c9c7b9f181822b1a4adb2cfd25acd60"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Naruto.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Naruto.ysm",
+      "sha256": "7af8efb2739f802212b8dd84047efe24d630a8848a3d63a7f8b7912e15b5de25"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Obito_0.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Obito_0.zip",
+      "sha256": "71cec70a1f4d3246a0a5be347baa19cf8e2c0f263fb14e58eb00bc526d843938"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Obito_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Obito_1.ysm",
+      "sha256": "88dbe9800b578d37a01c67e03429716606ab61cb2f26b1ad0fbde4734c49e528"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Pain.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Pain.ysm",
+      "sha256": "08c2116f321ac85538bf4b9ffbffd73cf2d887f5b4671c8e705f02d1047ec47b"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Sakura.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Sakura.ysm",
+      "sha256": "36103571f230d1c65b27d29e3628055662e9532beea3ab952949d1bc9ac12613"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Sasuke.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Naruto/Nar_Sasuke.ysm",
+      "sha256": "c411433b73269395114d5d8279516a9d1e4d45603aa9c9e70cfcec6ebc3c282d"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Nekopara/Nekopara_Vanilla_0.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Nekopara/Nekopara_Vanilla_0.zip",
+      "sha256": "2c1962446df3f5fc1c241b016f24234ee09a89a5c90482a4ad863c1da6efcd32"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Nekopara/Nekopara_Vanilla_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Nekopara/Nekopara_Vanilla_1.ysm",
+      "sha256": "5991dd3c2d8e2bc03361c2fdc2ceb8495a752ae24677b4fa2910d2dbc635ba9a"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Nekopara/Nekopara_Vanilla_2.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Nekopara/Nekopara_Vanilla_2.zip",
+      "sha256": "65054c1359d66dc68c4561f4aac928a6c5cf5a20dc0014bc4ed9bf47c90006b5"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Overwatch/Overwatch_Dva.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Overwatch/Overwatch_Dva.ysm",
+      "sha256": "fcad69241832ae0290d2df154914d1662ab5658e3e627088d507aa731e46141c"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Pokemon/Pokemon_Canari_v1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Pokemon/Pokemon_Canari_v1.ysm",
+      "sha256": "17e805f6ffe379a661aadcfe26259c749d724df29334c23f416f2f71a86d0b63"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Pokemon/Pokemon_Groudon.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Pokemon/Pokemon_Groudon.ysm",
+      "sha256": "50b9e37bfba7f17e464598b33e369f13c88561dc461373f22fcf108c0291bf24"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Pokemon/Pokemon_Lillie.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Pokemon/Pokemon_Lillie.ysm",
+      "sha256": "1cb276382452bf99f2355b181d603e16b2a3ed8cff9f62241c971d567bbc4f96"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_PussInBoots/PussInBoots_Death.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_PussInBoots/PussInBoots_Death.zip",
+      "sha256": "303ed45191dbe341e9380272ebe7f9ed1b04df8283bc92e976defe0b638738a1"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Tanks/Tanks_M1-Abrams.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Tanks/Tanks_M1-Abrams.ysm",
+      "sha256": "5321806984dc1d1348186333a84294daac69acd966030c14cfb3e7642524549f"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Adachi-Rei(pro max plus ultra).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Adachi-Rei(pro max plus ultra).ysm",
+      "sha256": "b0bf6ac3c279388bcf58232b593a2fade7edc96b734809c67d62104d48f4b19e"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Adachi-Rei(无机械骨骼).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Adachi-Rei(无机械骨骼).ysm",
+      "sha256": "4364a124cb6e5062ee6a56d65fbc05f487cb01cf9edcd752e0d4c5e40a011570"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Teto(会有人看吗awa).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Teto(会有人看吗awa).ysm",
+      "sha256": "c4cc56c8617e1c2c044a5de2f060d2d7d2d3ded417152cf585aa27fa830e916e"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Teto.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Teto.ysm",
+      "sha256": "0875bdd52b4e223b37d61480953229bfb1156e4effddc98ae3b28ae4900e99c3"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Tetoyo.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Utau_Tetoyo.ysm",
+      "sha256": "5f6e9df287ce51b2bec488419b45faa14812b89300987d8cb238fe84a7c52b92"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(A6c).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(A6c).ysm",
+      "sha256": "8f9ffed221e1ebb3e398473bb9bc6c27ade2fd2a524c496aa9e4b9122c221ab9"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(Fumo).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(Fumo).ysm",
+      "sha256": "b363fd65a39272446cf4d2b1333d8e0f553fbe713b61b9385f2872247d23686b"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(Fumo)_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(Fumo)_1.ysm",
+      "sha256": "46c716145b4572d01e56c89aab8f2d38ee05253d42e651a1945b100605ca33f7"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(McDonald)_nkrmc.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(McDonald)_nkrmc.ysm",
+      "sha256": "ea5bd8c61ba547c7b0a7404593ccfe8286d6660295c6c6259b9d3fbc710d04e2"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(机娘).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(机娘).ysm",
+      "sha256": "5f8f34430e1ff94c78b373b7981aae0f4f54819973bbcd1d72ff4ee03e9b6a08"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(机械神甫).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(机械神甫).ysm",
+      "sha256": "6b1431fbf1b403d1b5e21471934fb5a62ea04a76f2b86acfbc0893cbc2a68bac"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(百粉纪念).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(百粉纪念).ysm",
+      "sha256": "716496bb9ac092d48b48ff7b82903bf6dc54f14e619a178831b02d5629ab8023"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(请搭配tacz拓展包“赛博军械师”使用).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku(请搭配tacz拓展包“赛博军械师”使用).ysm",
+      "sha256": "df24a346daf89a3e388970512dc5ae379ac25757575a0f27337378d7973f7427"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_0.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_0.ysm",
+      "sha256": "29a4a02e7c2ac4bcb381efc62e1355f71e6f95ab3dd5e390108c8991d5a86562"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_1.ysm",
+      "sha256": "5c19f93926fff3c4805a39fdfda8dfa2ca0ba426e6b05a949a1c2b9f34097751"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_2.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_2.ysm",
+      "sha256": "6952fbf1d30e650d3b4847c363e4f7b7a15f2bc8fcce9639653a0ae6bfac1379"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_20250518.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_20250518.ysm",
+      "sha256": "1e0219cd59d1e3492480c97caa49b0fa30365592ff06fd49b4d6c32bddbd5c3f"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_ver.2022(hotfix2).ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Miku_ver.2022(hotfix2).ysm",
+      "sha256": "1b5671c616556970dc187200bdd08c84d701e61ebb4b7525e9bd9c46d8227e57"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Stardust.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_Vocaloid-UTAU/Vocaloid_Stardust.zip",
+      "sha256": "901bf05dd4bf816a72810d8d2b626adf7232f1a7977e3e8f1d92ea6796e171f7"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Angels-of-Delulu_01.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Angels-of-Delulu_01.ysm",
+      "sha256": "797a9cc9eeece1ae0d0368b4c4f90e09764bb487f511bee1b5d91867ce9d9109"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Angels-of-Delulu_02.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Angels-of-Delulu_02.ysm",
+      "sha256": "e4079b51747bea747f291d6052cc4700321f52ab9e76c4eb0411925f771e7dcc"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Angels-of-Delulu_03.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Angels-of-Delulu_03.ysm",
+      "sha256": "9ceb1a9ddea6605ca77562193104c474af7fbf14c4274f0d17863da5262f50e2"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Ellen_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Ellen_1.ysm",
+      "sha256": "b40e8cfe067751da4ca7250ed7b45d6a55282abb2c85fa9a82f0c27961be1fc8"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Jane-Doe.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Jane-Doe.ysm",
+      "sha256": "1e410704bf1c31e5d2d792ff353450f9b5e9679228596d83bb8d5b0fff003a56"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Jane-Doe_1.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Jane-Doe_1.ysm",
+      "sha256": "4d65a874867fd00dc305d2886fcbdaf1a1d4d9f44cb3d09acce15505d91780e8"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Jane-Doe_2.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Jane-Doe_2.zip",
+      "sha256": "d7847de0e5e79c699b6eba838e7a979d784738af11459a5276ab26436e067f53"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Miyabi.zip",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Miyabi.zip",
+      "sha256": "61161728f1113398f7ede6f31369ded4a45c72e3520ee237dc10e31580c98c39"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Nekomiya-Mana.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Nekomiya-Mana.ysm",
+      "sha256": "714eb8d720192ab5ff39ae463fd3ce004eca2b45e743993f40d57d5a825a4402"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Soldier-11.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Soldier-11.ysm",
+      "sha256": "ad2e2f2992172ece44d46c02dc93d2a6dcc891131ea710c44630055691a63af8"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Vivian.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Vivian.ysm",
+      "sha256": "329edd62a544e842be7a2fca78adc73ab9b33b954799a5560cfcc7920ea5443e"
+    },
+    {
+      "path": "config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Zhu-Yuan.ysm",
+      "entry": "minecraft/config/modpack_defaults/config/yes_steve_model/custom/_ZenlessZoneZero/ZZZ_Zhu-Yuan.ysm",
+      "sha256": "6b504e5de757ed36a79e89d7bf9343ce64f1d03c1082224561cef1cf5edcc4dd"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/bg1.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/bg1.png",
+      "sha256": "ac85d6954b4fa3f312affc30774f58adb6e9a5681819e579ae68fe4cb22e606b"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/bg2.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/bg2.png",
+      "sha256": "8d8fb2f241cca68cadaabbffcbe4ee09472fadc6a43008f86b6781581a07f2ea"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/button-4-hover.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/button-4-hover.png",
+      "sha256": "260892660ae82baefd24b6898c35d5e33b79a76f4ebfdec82ea6ff9437843c32"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/button-4.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/button-4.png",
+      "sha256": "c95551c757d6912e84d8db3ab0f8280b2b191e4fb1e26d9919134850d3b9f820"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/button-5-hover.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/button-5-hover.png",
+      "sha256": "39a03df29db67e3214b514eadb9b081fcb6ccafc773966e5b9ecc47b99824a1c"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/button-5.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/button-5.png",
+      "sha256": "7a1c591cf84c74b11efc727312d067c0d8fae0b06da24a0e1f1dc9f5499afb40"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/exit-hover.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/exit-hover.png",
+      "sha256": "2b5889e925f1e33bef826ee0327f11951a3577d40b4c871469ef3bceae59a5ec"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/exit.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/exit.png",
+      "sha256": "9aa2b750a05a0a0e1a91a19b9109d7f2346f9b7742bfbd3e325de540c71f3dd4"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/icon-16px.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/icon-16px.png",
+      "sha256": "53903449b5b3b53a654a657b9e14cb2729b9763992b2e08a432c540befdb7333"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/icon-32px.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/icon-32px.png",
+      "sha256": "62a67f35f34e3b8dbb1c17e58645ec6aadb9ccee836b8ab33ffbefe33a3f68a9"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/icon-model.icns",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/icon-model.icns",
+      "sha256": "e412b981a7ca4553b54c2413bbe87df2708c5f8f7a0706b073a1e0ecb4b942f7"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/logo-title.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/logo-title.png",
+      "sha256": "6a72f009dc89479f5b4f78a3fa7c9e67f385c8f9a4c3d01659bd7824d39c9c41"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/mods-hover.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/mods-hover.png",
+      "sha256": "04e3bd434fd44f0fda42783343eebb929b09f43536177ca4a8ae01aceb495828"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/mods.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/mods.png",
+      "sha256": "6bae8002d7c1f70c078b7528ad5b843993be6e24514d8302d58cc5d5e7d9d147"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/settings-hover.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/settings-hover.png",
+      "sha256": "fb1e0a407e33a728dd9713f81bdc1a13693cffab080d78a43f9553f716af233f"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/assets/settings.png",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/assets/settings.png",
+      "sha256": "0bfc5423fa904b0f0643b38c1da80db3e746a44fbe8e51e5fe09a3e2b19232e1"
+    },
+    {
+      "path": "config/modpack_defaults/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+      "entry": "minecraft/config/modpack_defaults/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+      "sha256": "d4e66bc22fcfa56158ca7100017623c71b1437fb4722229b6e064e0a48a5f5de"
+    },
+    {
+      "path": "mods/aero_no_horizon-1.0.4.jar",
+      "entry": "minecraft/mods/aero_no_horizon-1.0.4.jar",
+      "sha256": "8e92cb3c84186134b5579369360dbf010abda8fedf82a9410c5e237c612760cc"
+    }
+  ],
+  "manual_mods": []
+}

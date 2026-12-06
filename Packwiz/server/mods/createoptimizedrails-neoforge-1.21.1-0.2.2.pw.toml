@@ -1,0 +1,12 @@
+name = "createoptimizedrails-neoforge-1.21.1-0.2.2"
+filename = "createoptimizedrails-neoforge-1.21.1-0.2.2.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "1494319306"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1828442
+file-id = 9959243

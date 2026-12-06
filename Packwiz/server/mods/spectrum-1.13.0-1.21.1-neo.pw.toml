@@ -1,0 +1,16 @@
+name = "Spectrum"
+filename = "spectrum-1.13.0-1.21.1-neo.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/3rc31Hgo/versions/prvg2sYK/spectrum-1.13.0-1.21.1-neo.jar"
+hash-format = "sha512"
+hash = "e78d8c2434893e32169f4072e47e68290033866b195c948b14f17d134c3e7d97ef79217ec282f5b0046a2475163206d2b5c1b12088ec5160082c722f38648cdc"
+
+[update.modrinth]
+mod-id = "3rc31Hgo"
+version = "prvg2sYK"
+
+[update.curseforge]
+project-id = 556967
+file-id = 9914283

@@ -1,0 +1,12 @@
+name = "speedwheelmod-NeoForge-1.21.1.1"
+filename = "speedwheelmod-NeoForge-1.21.1.1.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "2832051128"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1099576
+file-id = 5717835

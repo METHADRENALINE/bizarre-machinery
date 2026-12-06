@@ -1,0 +1,12 @@
+name = "ftb-ultimine-neoforge-2101.1.15"
+filename = "ftb-ultimine-neoforge-2101.1.15.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "805267901"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 386134
+file-id = 8231400

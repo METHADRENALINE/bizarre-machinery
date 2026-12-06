@@ -1,0 +1,22 @@
+enabled = true
+dimensions = ["minecraft:overworld"]
+# Default: 250.0
+# Range: -2.0E7 ~ 2.0E7
+entry_height = 265.0
+# Default: 250.0
+# Range: -2.0E7 ~ 2.0E7
+exit_height = 250.0
+dimension_heights = []
+affect_players = true
+affect_ships = true
+affect_uncrewed_ships = true
+show_loaded_terrain = true
+visible_terrain_radius = "server"
+terrain_collision_mode = "when_visible_ahead"
+# Default: 3.0
+# Range: 0.0 ~ 60.0
+maneuver_time_seconds = 3.0
+# Default: 2.0
+# Range: 0.0 ~ 64.0
+exit_clearance_blocks = 2.0
+debug_logging = false

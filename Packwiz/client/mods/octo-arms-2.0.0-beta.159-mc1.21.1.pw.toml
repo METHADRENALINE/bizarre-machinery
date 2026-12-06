@@ -1,0 +1,12 @@
+name = "octo-arms-2.0.0-beta.159-mc1.21.1"
+filename = "octo-arms-2.0.0-beta.159-mc1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "3398690824"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1741356
+file-id = 9749722
