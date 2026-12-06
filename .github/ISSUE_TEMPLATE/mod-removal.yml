@@ -1,0 +1,40 @@
+name: Mod removal
+description: Suggest removing a mod from Bizarre Machinery
+title: "Mod removal: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Search existing requests](https://github.com/METHADRENALINE/bizarre-machinery/issues?q=is%3Aissue+%22Mod+removal%22) first. Use one issue per mod. For a replacement, use the [Mod request form](https://github.com/METHADRENALINE/bizarre-machinery/issues/new?template=mod-request.yml).
+  - type: input
+    id: mod
+    attributes:
+      label: Mod name
+      description: Enter the name of the mod as it appears in the pack.
+    validations:
+      required: true
+  - type: input
+    id: original
+    attributes:
+      label: Original request or project link
+      description: Link the issue that proposed the mod, if there is one, or the mod's project page.
+      placeholder: "#123 or https://modrinth.com/mod/..."
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why should it be removed?
+      description: Describe the problem. Include affected pack versions and steps to reproduce it when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: What would the pack lose?
+      description: Consider features, dependencies, and what might happen to existing worlds. Mention anything you could not verify.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional details
+      description: Optional logs, screenshots, test results, or a link to the discussion.
