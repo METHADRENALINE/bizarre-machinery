@@ -1,0 +1,12 @@
+name = "ftb-library-neoforge-2101.1.35"
+filename = "ftb-library-neoforge-2101.1.35.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "243616433"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 404465
+file-id = 8569579

@@ -1,0 +1,12 @@
+name = "connectivity-1.21.1-7.6"
+filename = "connectivity-1.21.1-7.6.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "1642034907"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 470193
+file-id = 7367221

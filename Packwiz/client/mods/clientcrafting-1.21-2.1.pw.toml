@@ -1,0 +1,12 @@
+name = "clientcrafting-1.21-2.1"
+filename = "clientcrafting-1.21-2.1.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "3484238619"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 888790
+file-id = 7920161

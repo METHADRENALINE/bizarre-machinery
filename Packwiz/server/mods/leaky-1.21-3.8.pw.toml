@@ -1,0 +1,12 @@
+name = "leaky-1.21-3.8"
+filename = "leaky-1.21-3.8.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "1662355919"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 856906
+file-id = 9408843

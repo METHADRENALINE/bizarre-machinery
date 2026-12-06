@@ -1,0 +1,12 @@
+name = "lets_do_create_compat-1.0.1-neoforge-1.21.1"
+filename = "lets_do_create_compat-1.0.1-neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "1595472444"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1556707
+file-id = 8510661

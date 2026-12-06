@@ -1,0 +1,12 @@
+name = "friendswine-0.2.1-NeoForge-1.21.1"
+filename = "friendswine-0.2.1-NeoForge-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "2604526639"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1727578
+file-id = 9626737

@@ -1,0 +1,12 @@
+name = "cosmeticarmorreworked-1.21.1-v1-neoforge"
+filename = "cosmeticarmorreworked-1.21.1-v1-neoforge.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "499008780"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 237307
+file-id = 5610814

@@ -1,0 +1,16 @@
+name = "BetterNether: New Dawn"
+filename = "BetterNether-21.0.25.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/fxX3RlL5/versions/TX8e0OlH/BetterNether-21.0.25.jar"
+hash-format = "sha512"
+hash = "f9ad57f333b480a7e0653d5fa662d821ad6c78053c01ea588f51fd42240486c87adbef0f66cfff2c8a23f4d1ea65d2b4e01207ecf71005f1e377255f954fc80b"
+
+[update.modrinth]
+mod-id = "fxX3RlL5"
+version = "TX8e0OlH"
+
+[update.curseforge]
+project-id = 1422293
+file-id = 8575676

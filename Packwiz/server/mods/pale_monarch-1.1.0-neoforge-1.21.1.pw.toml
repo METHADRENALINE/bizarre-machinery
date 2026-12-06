@@ -1,0 +1,16 @@
+name = "Pale Monarch"
+filename = "pale_monarch-1.1.0-neoforge-1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/o81lJtEG/versions/kPbRJt96/pale_monarch-1.1.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "43be70be7a483823757a55f14f56058e9ad9bc9e5d78bc879f38adf902fb1556aba952fb2cc28271e9f680c0cd3e26aa3a3130ebb1ab28ed4941b329db2bfcb4"
+
+[update.modrinth]
+mod-id = "o81lJtEG"
+version = "kPbRJt96"
+
+[update.curseforge]
+project-id = 1344842
+file-id = 7453262

@@ -1,0 +1,61 @@
+{
+  "archive": "https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.6.0-alpha",
+  "files": [
+    {
+      "path": "mods/bizarre-cape-1.0.0.jar",
+      "entry": "minecraft/mods/bizarre-cape-1.0.0.jar",
+      "sha256": "b520b7e56f0b34f9586b38f05407906dc0cab3a7e13647f04754ab76cf6b2385"
+    },
+    {
+      "path": "mods/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-42.jar",
+      "entry": "minecraft/mods/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-42.jar",
+      "sha256": "297b8e3eac945aad7d20fea3c6ae40212cad643ad381daab6d7c0873ec187d0f"
+    },
+    {
+      "path": "mods/paucal-0.7.1-pre-27+1.21.1-neoforge.jar",
+      "entry": "minecraft/mods/paucal-0.7.1-pre-27+1.21.1-neoforge.jar",
+      "sha256": "4be89c91385ffaecb5a0cc405d644dc7387c6f05705630b26df333a226ffae08"
+    },
+    {
+      "path": "mods/shatteredislands-1.0.0.jar",
+      "entry": "minecraft/mods/shatteredislands-1.0.0.jar",
+      "sha256": "bc4e3e1d05e17910f63f3c4fd532f415292f184f52ce61adc3076e8b3681fc78"
+    },
+    {
+      "path": "kubejs/assets/bizzare_machinery/textures/item/honeycomb_mold.png",
+      "entry": "minecraft/kubejs/assets/bizzare_machinery/textures/item/honeycomb_mold.png",
+      "sha256": "512e286567647c76c814ea9ce79baa88b2ef76fa834342705cfa3483bde99e9c"
+    },
+    {
+      "path": "kubejs/assets/bizzare_machinery/textures/item/iron_dust.png",
+      "entry": "minecraft/kubejs/assets/bizzare_machinery/textures/item/iron_dust.png",
+      "sha256": "92ab71f67111b6f15191769db1b3745b6775ae1d79c2c8c28946a8bb861e2473"
+    },
+    {
+      "path": "kubejs/assets/computercraft/textures/gui/term_font.png",
+      "entry": "minecraft/kubejs/assets/computercraft/textures/gui/term_font.png",
+      "sha256": "0b5d9e31c016a6c67329f8fa5ecb1363e1f79c60b28875bdb6c8717dd8bf7b9f"
+    },
+    {
+      "path": "kubejs/assets/minecraft/font/safei.ttf",
+      "entry": "minecraft/kubejs/assets/minecraft/font/safei.ttf",
+      "sha256": "7d38e5aa01a11de33caf1b09591cb9e38fe7c6c5950712b225d7503d9bca41b2"
+    },
+    {
+      "path": "kubejs/assets/minecraft/textures/font/logo.png",
+      "entry": "minecraft/kubejs/assets/minecraft/textures/font/logo.png",
+      "sha256": "ac1894936df87f8c5a7ba2bac27ff885f4bf474c3e073d0422c2c1971ff9fd8f"
+    },
+    {
+      "path": "mods/aero_no_horizon-1.0.4.jar",
+      "entry": "minecraft/mods/aero_no_horizon-1.0.4.jar",
+      "sha256": "8e92cb3c84186134b5579369360dbf010abda8fedf82a9410c5e237c612760cc"
+    }
+  ],
+  "manual_mods": [
+    {
+      "file": "TAB v5.5.0 1.20.5 - 1.21.1.jar",
+      "sha256": "abadbe8cf11b0736fdf3cdbac22a0518590acd118813983e99a6d16e9b94d985"
+    }
+  ]
+}

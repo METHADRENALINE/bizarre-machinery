@@ -1,0 +1,16 @@
+name = "Better Selective Combat"
+filename = "betterselectivecombat-neoforge-1.2.2+1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/ARaBurjl/versions/AVxaBgxX/betterselectivecombat-neoforge-1.2.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "814bbb04bc55eb5f83e3215e1e97030507dbd4facb4cfcdd9258126a37c6ff77d343107c525d69a310357353c3993042808dc1909574aea782550b3c3e6fd008"
+
+[update.modrinth]
+mod-id = "ARaBurjl"
+version = "AVxaBgxX"
+
+[update.curseforge]
+project-id = 1664386
+file-id = 9058112

@@ -1,0 +1,12 @@
+name = "recipeessentials-1.21.1-4.7"
+filename = "recipeessentials-1.21.1-4.7.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "36640916"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 907856
+file-id = 8463998

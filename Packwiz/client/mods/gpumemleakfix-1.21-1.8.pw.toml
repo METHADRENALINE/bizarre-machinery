@@ -1,0 +1,12 @@
+name = "gpumemleakfix-1.21-1.8"
+filename = "gpumemleakfix-1.21-1.8.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "1193908577"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 882495
+file-id = 5513549
