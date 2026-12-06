@@ -1,4 +1,21 @@
+# Bizarre Machinery changelog
+
+# (1.x.x)
+
+## 1.21.1
+
+### 1.6.0-alpha
+
+2026-12-06
+
+- NeoForge 21.1.249 → 21.1.268
+- KubeJS: added a slot for copper and netherite backtanks and removed the Create: Diesel Generators recipe for crushing logs into wood chips
+- FFmpeg and FFprobe updated to 9.1 on Windows and Linux
+
 ### Added
+
+MODS
+
 - C2ME 0.4.0-alpha.0.124
 - C2ME OpenCL 0.4.0-alpha.0.124
 - Create Cosmonautics Expansion 1.0.0
@@ -20,8 +37,9 @@
 - Shattered Islands 1.0.0
 
 ### Updated
-- NeoForge 21.1.249 → 21.1.268
-- KubeJS: added a slot for copper and netherite backtanks and removed the Create: Diesel Generators recipe for crushing logs into wood chips
+
+MODS
+
 - Accessories 1.1.0-beta.53 → 1.1.0-beta.54
 - Accessories Compatibility Layer 0.1.12 → 0.1.13
 - Aeronautics Player Tilt 0.2.0 → 0.3.3
@@ -94,11 +112,13 @@
 - Vanilla Backport 1.1.7.10 → 1.2.2
 - Let's Do: Vinery 1.5.3 → 1.5.6
 - Vista 5.5.5 → 5.6.11
-- FFmpeg and FFprobe updated to 9.1 on Windows and Linux
 - VS / Sable Hose Connectors 0.1.8 → 0.2.2
 - Xaero's Minimap 26.4.2 → 26.6.0
 - Xaero's World Map 1.44.2 → 1.47.0
 
 ### Removed
+
+MODS
+
 - Create: Better High Seas 0.2.1 (its features are now part of Create Deep Seas 3.x)
 - Better Chunk Loading 5.4 (replaced by C2ME)
