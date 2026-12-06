@@ -20,9 +20,9 @@ body:
       label: Minecraft 1.21.1 on NeoForge
       description: Is there a file for this Minecraft version and loader?
       options:
-        - Yes
-        - No
-        - Not sure
+        - "Yes"
+        - "No"
+        - "Not sure"
     validations:
       required: true
   - type: textarea
