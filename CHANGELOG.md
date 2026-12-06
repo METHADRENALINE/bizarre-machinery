@@ -1,9 +1,5 @@
 # Bizarre Machinery changelog
 
-# (1.x.x)
-
-## 1.21.1
-
 ### 1.6.0-alpha
 
 2026-12-06
