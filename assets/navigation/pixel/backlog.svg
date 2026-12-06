@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="42" viewBox="0 0 112 42" role="img" aria-labelledby="title">
+  <title id="title">Backlog</title>
+  <g shape-rendering="crispEdges">
+    <path d="M2 0H110V2H112V40H110V42H2V40H0V2H2Z" fill="#121418"/>
+    <path d="M2 2H110V36H2Z" fill="#253039"/>
+    <path d="M2 2H110V4H2Z" fill="#a2d5ec" opacity=".72"/>
+    <path d="M2 36H110V40H2Z" fill="#1a1d23"/>
+    <path d="M43 10H44V30H43Z" fill="#a2d5ec" opacity=".27"/>
+    <g transform="translate(10 8)" fill="#a2d5ec">
+      <path d="M4 5h4v4H4zM4 11h4v4H4zM4 17h4v4H4zM12 6h12v2H12zM12 12h12v2H12zM12 18h12v2H12z"/>
+    </g>
+  </g>
+  <text x="52" y="25" fill="#f3f5fa" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700">Backlog</text>
+</svg>

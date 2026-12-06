@@ -10,14 +10,13 @@
 <p align="center">
   Build a railway, take a submarine into the deep, or assemble a rocket and leave the planet behind.
   Take up witchcraft and fly a broom instead, or mix magic with machinery and give that broom a thruster.
-  In Bizarre Machinery, you decide how weird the ride gets.
+  In this pack, you decide how bizarre the ride gets.
 </p>
 
 <p align="center">
-  <a href="#downloads"><img src="./assets/navigation/pixel/downloads.svg" alt="Downloads" width="130" height="42"></a>
-  <a href="#server-setup"><img src="./assets/navigation/pixel/server-setup.svg" alt="Server Setup" width="145" height="42"></a>
   <a href="./CONTRIBUTING.md"><img src="./assets/navigation/pixel/contributing.svg" alt="Contributing" width="145" height="42"></a>
   <a href="./CHANGELOG.md"><img src="./assets/navigation/pixel/changelog.svg" alt="Changelog" width="130" height="42"></a>
+  <a href="./BACKLOG.md"><img src="./assets/navigation/pixel/backlog.svg" alt="Backlog" width="112" height="42"></a>
 </p>
 
 ## Downloads
@@ -31,6 +30,14 @@
 ## Server Setup
 
 The [server Packwiz source](Packwiz/server) targets NeoForge 21.1.268 and Java 25. Files needed in addition to the Packwiz index are listed in [external-files.json](Packwiz/server/external-files.json).
+
+## Credits
+
+[Gastron001](https://github.com/gastron001) came up with the original concept for Bizarre Machinery, put together its first mod list, and wrote all of its KubeJS scripts.
+
+People who play on the official private server and bring Bizarre Machinery to life.
+
+People who take an interest in the modpack and help make it better.
 
 ## License
 
