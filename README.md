@@ -1,26 +1,37 @@
-# Bizarre Machinery
+<p align="center">
+  <img src="./assets/server-title.png" alt="Bizarre Machinery" width="640">
+</p>
 
-Minecraft 1.21.1 modpack for NeoForge. [Releases](https://github.com/METHADRENALINE/bizarre-machinery/releases) have separate client and server bundles.
+<p align="center">
+  <a href="https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-1"><img src="https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=flat-square" alt="Minecraft 1.21.1"></a>
+  <a href="https://neoforged.net/"><img src="https://img.shields.io/badge/NeoForge-21.1.268-F16436?style=flat-square" alt="NeoForge 21.1.268"></a>
+</p>
 
-| Pack | Packwiz source | Java |
-| --- | --- | --- |
-| Client | [Packwiz/client](Packwiz/client) | 21 |
-| Server | [Packwiz/server](Packwiz/server) | 25 |
+<p align="center">
+  Build a railway, take a submarine into the deep, or assemble a rocket and leave the planet behind.
+  Take up witchcraft and fly a broom instead, or mix magic with machinery and give that broom a thruster.
+  In Bizarre Machinery, you decide how weird the ride gets.
+</p>
 
-## Client
+<p align="center">
+  <a href="#downloads"><img src="./assets/navigation/pixel/downloads.svg" alt="Downloads" width="130" height="42"></a>
+  <a href="#server-setup"><img src="./assets/navigation/pixel/server-setup.svg" alt="Server Setup" width="145" height="42"></a>
+  <a href="./CONTRIBUTING.md"><img src="./assets/navigation/pixel/contributing.svg" alt="Contributing" width="145" height="42"></a>
+  <a href="./CHANGELOG.md"><img src="./assets/navigation/pixel/changelog.svg" alt="Changelog" width="130" height="42"></a>
+</p>
 
-For regular play, import an edition from the existing download host:
+## Downloads
 
-- [Prism Launcher](https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.6.0-alpha)
-- [Modrinth](https://adrenaline.sytes.net/bizarre-machinery/downloads/modrinth-1.6.0-alpha)
-- [CurseForge](https://adrenaline.sytes.net/bizarre-machinery/downloads/curseforge-1.6.0-alpha)
+| Launcher | Import file |
+| --- | --- |
+| Prism Launcher | [Prism ZIP](https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.6.0-alpha) |
+| Modrinth App | [Modrinth pack](https://adrenaline.sytes.net/bizarre-machinery/downloads/modrinth-1.6.0-alpha) |
+| CurseForge App | [CurseForge ZIP](https://adrenaline.sytes.net/bizarre-machinery/downloads/curseforge-1.6.0-alpha) |
 
-For the GitHub Packwiz bundle, use Python 3.11 or newer. Run `python install.py --target /path/to/instance/minecraft` against the empty Minecraft directory of a NeoForge 21.1.268 instance. The bundle includes the base Prism instance files.
+## Server Setup
 
-## Server
+The [server Packwiz source](Packwiz/server) targets NeoForge 21.1.268 and Java 25. Files needed in addition to the Packwiz index are listed in [external-files.json](Packwiz/server/external-files.json).
 
-Unpack the server bundle, then run `python3 install.py --target ./bm-server` with Java 25. The installer downloads the mods and installs NeoForge 21.1.268. Use the generated `run.sh` or `run.bat` after reviewing Minecraft's EULA and the server settings.
+## License
 
-The server bundle does not include the live BM world, accounts, remote integrations, or the backup service. The production TAB build is a manual addition listed in `external-files.json`.
-
-Both bundles retrieve edition-specific assets, including Shattered Islands, from the existing Prism download, with checksum verification. Pass `--prism-archive /path/to/archive.zip` to use an existing local download. Those assets are not uploaded separately to GitHub.
+Project source files are licensed under the [Mozilla Public License 2.0](./LICENSE). Original project assets and branding are All Rights Reserved.
