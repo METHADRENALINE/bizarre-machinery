@@ -1,0 +1,53 @@
+name: Mod request
+description: Suggest adding or replacing a mod in Bizarre Machinery
+title: "Mod request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Search existing requests](https://github.com/METHADRENALINE/bizarre-machinery/issues?q=is%3Aissue+%22Mod+request%22) first. Use one issue per mod. You do not need to edit the pack or open a pull request.
+  - type: input
+    id: project
+    attributes:
+      label: Mod link
+      description: Link to the mod on Modrinth, CurseForge, or its official project page.
+      placeholder: https://modrinth.com/mod/...
+    validations:
+      required: true
+  - type: dropdown
+    id: compatibility
+    attributes:
+      label: Minecraft 1.21.1 on NeoForge
+      description: Is there a file for this Minecraft version and loader?
+      options:
+        - Yes
+        - No
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What does the mod do?
+      description: Describe what it adds or changes.
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: Why should it be in the pack?
+      description: Explain what it adds to Bizarre Machinery. Name the existing mod if this is a replacement.
+    validations:
+      required: true
+  - type: textarea
+    id: drawbacks
+    attributes:
+      label: Drawbacks or conflicts
+      description: List known issues, dependencies, performance costs, or distribution restrictions. Write "None known" if you have not found any.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional details
+      description: Optional version links, test results, or screenshots.
