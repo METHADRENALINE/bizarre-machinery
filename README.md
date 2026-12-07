@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://neoforged.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/supported/neoforge_vector.svg" height="40" alt="Available for NeoForge" /></a>
+  <a href="https://neoforged.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/cozy/supported/neoforge_vector.svg" height="44" alt="Available for NeoForge" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-1">Minecraft 1.21.1</a> &middot; <a href="https://neoforged.net/">NeoForge 21.1.268</a>
+  <a href="https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-1"><img src="https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=flat-square" alt="Minecraft 1.21.1"></a>
+  <a href="https://neoforged.net/"><img src="https://img.shields.io/badge/NeoForge-21.1.268-F16436?style=flat-square" alt="NeoForge 21.1.268"></a>
 </p>
 
 <p align="center">
