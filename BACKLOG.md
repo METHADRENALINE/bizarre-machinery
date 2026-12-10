@@ -1,6 +1,6 @@
 # Bizarre Machinery Backlog
 
-**Target:** 1.6.1 Alpha or 1.7.0 Alpha
+**Target:** 1.7.0 Alpha
 
 Add planned work as checklist items and link the relevant issue when there is one. Put ideas that need a decision under **Needs Triage**.
 
