@@ -39,6 +39,11 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 
 ---
 
+- Add Create: Chipped<br>
+  [<sub>link</sub>](https://www.curseforge.com/minecraft/mc-mods/create-chipped)
+
+---
+
 - Remove Kubejs server scripts regarding the backtank slot
 
 ## Client
