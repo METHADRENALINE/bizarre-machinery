@@ -75,6 +75,13 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 - Add EMI QuickIndex<br>
 <sub>[link](https://www.curseforge.com/minecraft/mc-mods/emi-quickindex)</sub>
 
+---
+
+- Turn off GCreate Aeronautics: Gadgets & Gizmos update popup<br>
+  <sub>config/gadgetsngizmos/versioned_popups.json</sub>  
+- Turn off Split The Atom GPU load warning<br>
+  <sub>after first loginh a file sta-visuals-prompt-seen appears in the config, copy it to default config</sub>
+
 ## Server
 
 ## Needs Triage
