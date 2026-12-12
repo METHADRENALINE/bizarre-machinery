@@ -8,15 +8,19 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 
 ## General
 
-- Update Create: Cosmonautics<br>
-  <sub>fixes the exploit with it's sputnik system</sub>
 - Update \[Let's Do\] Brewery<br>
   <sub>item duplication</sub>
 - Update \[Let's Do\] Farm & Charm
+- Update Almanac<br>
+  <sub>required by Let Me Despawn</sub>
 - Update Create Aeronautics: Gadgets & Gizmos<br>
   <sub>lots of fixes and additions that were skipped</sub>
 - Update Create: Connected<br>
   <sub>lag fixes for some of it's items</sub>
+- Update Create: Cosmonautics<br>
+  <sub>fixes the exploit with it's sputnik system</sub>
+- Update Create Pocket Sized<br>
+  <sub>requires [Pym](https://modrinth.com/mod/pym)</sub>
 - Update Create: Radars<br>
   <sub>skipped updates</sub>
 - Update Create: Sound of Steam
@@ -27,6 +31,8 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 - Update Let's Do Create Compat
 - Update MineVegas Casino<br>
   <sub>Multiplayer for games</sub>
+- Update Modonomicon<br>
+  <sub>required by Spectrum</sub>
 - Update Oh The Bioms We've Gone
 - Update Oh The Trees You'll Grow
 - Update Sable Cleanup Tools
@@ -39,7 +45,18 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 
 ---
 
-- Remove Kubejs server scripts regarding the backtank slot
+- Add Create: Chipped<br>
+  <sub>decorative block variations for create mod blocks [link](https://www.curseforge.com/minecraft/mc-mods/create-chipped)</sub>
+- Add Create: Covered<br>
+  <sub>improvements for decorations on any create machine [link](https://modrinth.com/mod/create-covered)</sub>
+- Add Create Control Panels<br>
+  <sub>might be useful for reactor controls [link](https://www.curseforge.com/minecraft/mc-mods/create-control-panels)</sub>
+- Add Create: Split The Atom<br>
+  <sub>the nuclear mod [link](https://www.curseforge.com/minecraft/mc-mods/create-split-the-atom)</sub>
+- Add Dungeon Config<br>
+  <sub>required by Let Me Despawn [link](https://www.curseforge.com/minecraft/mc-mods/dungeonconfig)</sub>
+- Add Ruminate<br>
+  <sub>required by Create: Split The Atom [link](https://www.curseforge.com/minecraft/mc-mods/ruminate)</sub>
 
 ## Client
 
@@ -47,9 +64,20 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 - Update Jade
 - Update Sable Sublevels on Xaero's Maps
 
+---
+
+- Add JEI/EMI Optimizations<br>
+  <sub>[link](https://www.curseforge.com/minecraft/mc-mods/jeiemi-optimizations)</sub>
+- Add EMI QuickIndex<br>
+  <sub>[link](https://www.curseforge.com/minecraft/mc-mods/emi-quickindex)</sub>
+
+---
+
+- Turn off the Create Aeronautics: Gadgets & Gizmos update popup<br>
+  <sub>config/gadgetsngizmos/versioned_popups.json</sub>
+- Turn off Split The Atom GPU load warning<br>
+  <sub>copy sta-visuals-prompt-seen from the config folder to the default config after the first login</sub>
+
 ## Server
 
 ## Needs Triage
-
-- Add Split The Atom<br>
-  <sub> not yet came out, but will be soon </sub>
