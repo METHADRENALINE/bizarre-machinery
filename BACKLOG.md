@@ -8,8 +8,6 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 
 ## General
 
-- Update Create: Cosmonautics<br>
-  <sub>fixes the exploit with it's sputnik system</sub>
 - Update \[Let's Do\] Brewery<br>
   <sub>item duplication</sub>
 - Update \[Let's Do\] Farm & Charm
@@ -17,6 +15,10 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
   <sub>lots of fixes and additions that were skipped</sub>
 - Update Create: Connected<br>
   <sub>lag fixes for some of it's items</sub>
+- Update Create: Cosmonautics<br>
+  <sub>fixes the exploit with it's sputnik system</sub>
+- Update Create Pocket Sized<br>
+  <sub>will require addition of pym mod [link](https://modrinth.com/mod/pym)</sub>
 - Update Create: Radars<br>
   <sub>skipped updates</sub>
 - Update Create: Sound of Steam
@@ -40,7 +42,15 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 ---
 
 - Add Create: Chipped<br>
-  [<sub>link</sub>](https://www.curseforge.com/minecraft/mc-mods/create-chipped)
+  <sub>decorative block variations for create mod blocks [link](https://www.curseforge.com/minecraft/mc-mods/create-chipped)</sub>
+- Add Create: Covered<br>
+  <sub>improvements for decorations on any create machine [link](https://modrinth.com/mod/create-covered)</sub>
+- Add Create Control Panels<br>
+  <sub>when there will be a reactor it might be usefull [link](https://www.curseforge.com/minecraft/mc-mods/create-control-panels)</sub>
+- Add Create Split The atom<br>
+  <sub>the nuclear mod [link](https://www.curseforge.com/minecraft/mc-mods/create-split-the-atom)</sub>
+- Add Ruminate<br>
+  <sub> a dependency for nuclear mod [link](https://www.curseforge.com/minecraft/mc-mods/ruminate)</sub>
 
 ---
 
@@ -51,6 +61,13 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 - Update Iris Viel Compat
 - Update Jade
 - Update Sable Sublevels on Xaero's Maps
+
+---
+
+- Add JEI/EMI Optimizations<br>
+<sub>[link](https://www.curseforge.com/minecraft/mc-mods/jeiemi-optimizations)</sub>
+- Add EMI QuickIndex<br>
+<sub>[link](https://www.curseforge.com/minecraft/mc-mods/emi-quickindex)</sub>
 
 ## Server
 
