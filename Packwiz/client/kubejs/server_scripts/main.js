@@ -208,7 +208,6 @@ ServerEvents.tags('item', event => {
 	//curius
 
  	event.add('curios:face', 'create:goggles')
-	event.add('curios:backtank', ['create:copper_backtank', 'create:netherite_backtank'])
 
 	//nethersteeel
 
