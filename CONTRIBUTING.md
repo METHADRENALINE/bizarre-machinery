@@ -10,15 +10,17 @@ Open an issue, not a pull request. Maintainers handle changes to the mod list.
 > [!NOTE]
 > Before suggesting a new mod, try launching a separate copy of the pack with it installed.
 
-## Editing KubeJS
+## Editing the Pack
 
 1. Create a branch from `main`. Fork the repository first if you don't have write access.
-2. Edit the script in [Packwiz/client/kubejs](Packwiz/client/kubejs) or [Packwiz/server/kubejs](Packwiz/server/kubejs). For shared recipes and tags, make the same edit to `server_scripts/main.js` in both packs.
-3. Test the change in-game. From the repository root, run the refresh command for each pack you touched:
+2. Add, edit, move or delete files in [Packwiz/client](Packwiz/client) or [Packwiz/server](Packwiz/server). For shared recipes and tags, make the same edit to `kubejs/server_scripts/main.js` in both packs.
+3. Open a PR against `main`. Say what changed and how you tested it (if you even tested it, lol...)
+
+For branches in this repository, GitHub Actions refreshes both packs on every PR update and commits any index changes to your branch after the build passes. Pull the commit before pushing more changes.
+
+For forks, run these commands from the repository root and include the updated `index.toml` and `pack.toml` files in your PR:
 
 ```sh
 packwiz --pack-file Packwiz/client/pack.toml refresh
 packwiz --pack-file Packwiz/server/pack.toml refresh
 ```
-
-4. Open a PR against `main` with the scripts and refreshed `pack.toml` and `index.toml` files. Say what changed and how you tested it (if you even tested it, lol...)
