@@ -225,18 +225,6 @@ file = "kubejs/assets/bizzare_machinery/models/item/bread_of_bread.json"
 hash = "bf6011bc9130652a440e9eba33d41073de7dcaafa25ba9013c8bc035453d7c11"
 
 [[files]]
-file = "kubejs/assets/curios/lang/en_us.json"
-hash = "7cef12fdd6fd09e60556808158272a84c2ea6c804e2644fe3927e234e9a80801"
-
-[[files]]
-file = "kubejs/assets/curios/lang/ru_ru.json"
-hash = "2f7dbaeccda1360f10676a7ef2fe2eec0295d5de8df8426e6a8f5e2fcfa35989"
-
-[[files]]
-file = "kubejs/assets/curios/lang/uk_ua.json"
-hash = "d833c74cd23c4d8396502ea4686a3212ddacf12768f2ee0e407764116f1ef03a"
-
-[[files]]
 file = "kubejs/assets/minecraft/font/default.json"
 hash = "17f766b327440666823b18fa7bb646c6ffe9408ad2df0d1b0ac17aa15dfadf58"
 
@@ -253,24 +241,12 @@ file = "kubejs/assets/travelerstitles/lang/uk_ua.json"
 hash = "afd905da4971515ba127856eb2ec324aea221afde4cb14b038b790f7fe91cf86"
 
 [[files]]
-file = "kubejs/data/bizzare_machinery/curios/entities/backtank.json"
-hash = "950001076342a7903c600b58252161055f681eacb773787cf2ce0d35e7854a43"
-
-[[files]]
-file = "kubejs/data/bizzare_machinery/curios/slots/backtank.json"
-hash = "e43a1bf96cebbdc5f3dd74a4b20043a942904d5a8ab0b5de8251f115d3367cce"
-
-[[files]]
 file = "kubejs/server_scripts/custom_items_required.js"
 hash = "6e2dbb5dc4488b64dbde6332bf2331cc05e7a58673bbb2ee20d86d838cef628d"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
-hash = "9841b085173565db2a9fbd395a709310aa3d785f5860c757eb5ecd9ae8b6879e"
-
-[[files]]
-file = "kubejs/startup_scripts/backtank_render.js"
-hash = "f62dbe93f305a7e61d99504803766da4b34a03b4d6755c94222d3228ec7c074e"
+hash = "d6056ddec4c089ea762ee838e7c033d3106f16608fcae15dace158b7dcdc3aa9"
 
 [[files]]
 file = "kubejs/startup_scripts/client_title_screen.js"
