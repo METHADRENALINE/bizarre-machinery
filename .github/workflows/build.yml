@@ -12,13 +12,102 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.refresh.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-go@v5
+        if: github.event_name == 'pull_request'
+        with:
+          go-version: '1.25.x'
+          cache: false
+      - name: Refresh both Packwiz indexes
+        id: refresh
+        if: github.event_name == 'pull_request'
+        env:
+          INTERNAL: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.head_ref != github.event.repository.default_branch }}
+        run: |
+          go install github.com/packwiz/packwiz@v0.0.0-20261014010756-170b22d78595
+          for side in client server; do
+            packwiz --pack-file "Packwiz/$side/pack.toml" refresh
+          done
+          git add -- Packwiz/{client,server}/{index,pack}.toml
+          if ! git diff --cached --quiet; then
+            if [[ "$INTERNAL" != true ]]; then
+              echo "::error::Run packwiz refresh for both packs as described in CONTRIBUTING.md"
+              exit 1
+            fi
+            git -c user.name=local -c user.email=local@localhost commit -m "refresh packwiz indexes"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: steps.refresh.outputs.changed == 'true'
+        with:
+          name: packwiz-indexes
+          path: |
+            Packwiz/client/index.toml
+            Packwiz/client/pack.toml
+            Packwiz/server/index.toml
+            Packwiz/server/pack.toml
+          retention-days: 1
+      - name: Test against the PR base
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: git -c user.name=local -c user.email=local@localhost merge --no-commit --no-ff "$BASE_SHA"
       - run: python scripts/build.py
       - uses: actions/upload-artifact@v4
         with:
           name: packwiz-bundles
           path: dist/*.zip
+
+  sync:
+    needs: build
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.head_ref != github.event.repository.default_branch &&
+      needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      statuses: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: packwiz-indexes
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('node:fs')
+            const { head } = context.payload.pull_request
+            const additions = ['client', 'server'].flatMap(side =>
+              ['index.toml', 'pack.toml'].map(file => ({
+                path: `Packwiz/${side}/${file}`,
+                contents: fs.readFileSync(`${side}/${file}`, 'base64')
+              }))
+            )
+            const { createCommitOnBranch } = await github.graphql(`
+              mutation ($input: CreateCommitOnBranchInput!) {
+                createCommitOnBranch(input: $input) { commit { oid } }
+              }`, { input: {
+                branch: { repositoryNameWithOwner: process.env.GITHUB_REPOSITORY, branchName: head.ref },
+                expectedHeadOid: head.sha,
+                message: { headline: 'chore: let packwiz count the files' },
+                fileChanges: { additions }
+              } })
+            await github.rest.repos.createCommitStatus({
+              ...context.repo,
+              sha: createCommitOnBranch.commit.oid,
+              context: 'build',
+              state: 'success',
+              description: 'Both refreshed packs passed the build',
+              target_url: `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${context.runId}`
+            })
