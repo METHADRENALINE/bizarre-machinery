@@ -11,6 +11,8 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 - Update \[Let's Do\] Brewery<br>
   <sub>item duplication</sub>
 - Update \[Let's Do\] Farm & Charm
+- Update Almanac<br>
+  <sub>required lib for let me despawn</sub>
 - Update Create Aeronautics: Gadgets & Gizmos<br>
   <sub>lots of fixes and additions that were skipped</sub>
 - Update Create: Connected<br>
@@ -29,6 +31,8 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 - Update Let's Do Create Compat
 - Update MineVegas Casino<br>
   <sub>Multiplayer for games</sub>
+- Update Modonomicon<br>
+  <sub>required lib for spectrum</sub>
 - Update Oh The Bioms We've Gone
 - Update Oh The Trees You'll Grow
 - Update Sable Cleanup Tools
@@ -49,6 +53,8 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
   <sub>when there will be a reactor it might be usefull [link](https://www.curseforge.com/minecraft/mc-mods/create-control-panels)</sub>
 - Add Create Split The atom<br>
   <sub>the nuclear mod [link](https://www.curseforge.com/minecraft/mc-mods/create-split-the-atom)</sub>
+- Add dDungeon Config<br>
+  <sub> required lib for Let Me Despawn [link](https://www.curseforge.com/minecraft/mc-mods/dungeonconfig) </sub>
 - Add Ruminate<br>
   <sub> a dependency for nuclear mod [link](https://www.curseforge.com/minecraft/mc-mods/ruminate)</sub>
 
