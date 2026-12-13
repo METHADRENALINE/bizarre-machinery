@@ -1,0 +1,16 @@
+name = "Create Aeronautics: Gadgets & Gizmos"
+filename = "gadgets-and-gizmos-bundled-2.2.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Sza3GgEL/versions/bh60xSXK/gadgets-and-gizmos-bundled-2.2.2.jar"
+hash-format = "sha512"
+hash = "822d44f7b2a2d94742444821afacd148070204ce2202e4828028e855c1db3048a847581ea7aea665c81203af468c300bede236dc0d512f21f903cb15af40e72d"
+
+[update.modrinth]
+mod-id = "Sza3GgEL"
+version = "bh60xSXK"
+
+[update.curseforge]
+project-id = 1537945
+file-id = 10268416

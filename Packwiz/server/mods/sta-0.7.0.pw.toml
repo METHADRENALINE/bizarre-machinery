@@ -1,0 +1,12 @@
+name = "Create: Split The Atom"
+filename = "sta-0.7.0.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "3604330307"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1858816
+file-id = 10244063

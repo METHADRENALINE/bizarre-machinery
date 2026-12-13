@@ -1,0 +1,12 @@
+name = "EMI QuickIndex"
+filename = "emi-quickindex-1.21.1-neoforge-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "murmur2"
+hash = "1228092456"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1734549
+file-id = 9104705

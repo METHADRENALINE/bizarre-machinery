@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "Prism/instance.cfg"
-hash = "accb914ab88a99633ddf36eb20ae1dacf108fc4e3605d18d367fcd9832dceeb2"
+hash = "6bb2908c65f2360024608e2337541b9521af9dfdef4573c39c4a4790d5016b99"
 
 [[files]]
 file = "Prism/mmc-pack.json"
@@ -45,8 +45,16 @@ file = "config/modpack_defaults/config/create_submarine-client.toml"
 hash = "33bf4c727e7afbd297432bdb06cd934b76c865d2c3bd5b729fe97d6b341507df"
 
 [[files]]
+file = "config/modpack_defaults/config/createtweakedcontrollers-client.toml"
+hash = "f32437db6642b0d84f69c62f85447620eb11d422584153c99f7ecd1fc0464d24"
+
+[[files]]
 file = "config/modpack_defaults/config/cubes_without_borders.json"
 hash = "a4aee6e8a5d70b99ff27b14f9093c519909d96e54e1e1a06caff60b186696786"
+
+[[files]]
+file = "config/modpack_defaults/config/dungeonconfig/dungeonconfig.json5"
+hash = "a04631c4050223fd80be88c37b6c1b24296bd1791ed37c54d7365ced35ff5445"
 
 [[files]]
 file = "config/modpack_defaults/config/fancymenu/custom_gui_screens.txt"
@@ -58,11 +66,11 @@ hash = "78fce879237727528acbd2b4f726e556bf0f97ce08d2d7d14447e3d1a0c6187f"
 
 [[files]]
 file = "config/modpack_defaults/config/fancymenu/customization/title_screen_layout-2.txt"
-hash = "cc757bf6c590db161c08e7ccf7d54b5433c9a4a0482ca16c292802ee413ef872"
+hash = "002cde5b81cc4f321b93a1018dd16eb79b200a0be2d3a9e678821083599b5536"
 
 [[files]]
 file = "config/modpack_defaults/config/fancymenu/customization/title_screen_layout.txt"
-hash = "2454207ba5f6d9abe2b9321d6bcf691605e2e72fa5d2874f2538a8b8dff7a724"
+hash = "ceae68a1e8d371a032edde1dfef5779bd6891b641e9d90bbb39b2bc5653f9d3f"
 
 [[files]]
 file = "config/modpack_defaults/config/fancymenu/legacy_checklist.txt"
@@ -111,6 +119,10 @@ hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
 [[files]]
 file = "config/modpack_defaults/config/fml.toml"
 hash = "aa085dda6472dc7e72a22ad49027095192d107d0032024d7215902285b988cfd"
+
+[[files]]
+file = "config/modpack_defaults/config/gadgetsngizmos/versioned_popups.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
 
 [[files]]
 file = "config/modpack_defaults/config/rocketnautics-client.toml"
@@ -206,7 +218,7 @@ hash = "97209df4a0dc38235c6eb03fb537958ecd7e4dd080109d8c4543c0bbb8368e80"
 
 [[files]]
 file = "external-files.json"
-hash = "f429f3faf22bddc35e4e3cd76951ff036bf058d6632c86b66699e64ea45fe58b"
+hash = "84fa2037d5783ca93f875827f47e17f78415091bd7a3ccdf8e60ab360fe3778a"
 
 [[files]]
 file = "kubejs/assets/bizzare_machinery/lang/en_us.json"
@@ -238,7 +250,11 @@ hash = "6f0ba79c6beab0e76f571d499630b0790e4d1edf26cf9e853a6b63bfb649ae3c"
 
 [[files]]
 file = "kubejs/assets/travelerstitles/lang/uk_ua.json"
-hash = "afd905da4971515ba127856eb2ec324aea221afde4cb14b038b790f7fe91cf86"
+hash = "33f8cbd665b2cc8b4ed4e32934a812b820eeb4e1f3161a0537f68d6bc96e9510"
+
+[[files]]
+file = "kubejs/client_scripts/gadgets_popup.js"
+hash = "a6c6175f676786ab74068e432bb5d663cf3d1cb27436127d85cec7b57c41fa9c"
 
 [[files]]
 file = "kubejs/server_scripts/custom_items_required.js"
@@ -297,8 +313,8 @@ hash = "2f985c1415772106b91e2812582739315d56ffa262863567eea6e85503222c87"
 metafile = true
 
 [[files]]
-file = "mods/almanac-1.21.1-2-neoforge-1.5.2.pw.toml"
-hash = "27ea3c8fb1a12f0126227d9a7e0585ea732f3c888b92efa48e58150402849a59"
+file = "mods/almanac-neoforge-1.21.1-1.26.11.1.pw.toml"
+hash = "11a2cf8790258480d5f07212a52778dac4501d081d5adeb4210adc5bb60da70f"
 metafile = true
 
 [[files]]
@@ -454,6 +470,11 @@ metafile = true
 [[files]]
 file = "mods/bits_n_bobs-2.3.5.pw.toml"
 hash = "cbf57576255b44e6899f9c074c2711fbf3c619d4f3f4333615aa8ae56e331d61"
+metafile = true
+
+[[files]]
+file = "mods/bizarre-cape-1.1.0.pw.toml"
+hash = "c70744d0194b4c3b01bcb5e097f4bb5121e9c91c1cdfd4b9fb666bac76a479f9"
 metafile = true
 
 [[files]]
@@ -642,8 +663,8 @@ hash = "092b84fa15e55b4cae23a93a54aecd1f8b0ef12f6b38e8a6f955ce00507bb3f3"
 metafile = true
 
 [[files]]
-file = "mods/cosmonautics-26.08.307.pw.toml"
-hash = "f540022b1802cde6f2905ceeff65ad55e736468f82798e76c3683554b5ae6092"
+file = "mods/cosmonautics-26.12.310.pw.toml"
+hash = "cc20d8d5015076486c3072ad04b17ab10270ff7570065e546f0de299e5deef4d"
 metafile = true
 
 [[files]]
@@ -707,8 +728,18 @@ hash = "def8b5d831f886eee8658473fcd6636122b4db1a5d624992d4c5c9316303122c"
 metafile = true
 
 [[files]]
-file = "mods/create_connected-1.3.2-mc1.21.1.pw.toml"
-hash = "b3aa1da6fdbfab0ce61f8668751529be6493bde772916a330419d2342e5cc20e"
+file = "mods/create_chipped-1.2.0-neoforge-1.21.1.pw.toml"
+hash = "2e0c58dd9a166e4b0fd30e2df58f7b57b6d09c653a4b3b1c816d3922e29ce4de"
+metafile = true
+
+[[files]]
+file = "mods/create_connected-1.3.4-mc1.21.1.pw.toml"
+hash = "cccd18a39884da211c1b030aa907aa55e57243302d6a54d85d4b60a1b3445747"
+metafile = true
+
+[[files]]
+file = "mods/create_controlling-neoforge-0.3.0-1.21.1.pw.toml"
+hash = "477daba0a35da6be478d755816027c58fd8600b30f2034f3c4be96e27d25d36b"
 metafile = true
 
 [[files]]
@@ -769,6 +800,11 @@ metafile = true
 [[files]]
 file = "mods/createbigcannons-5.11.7+mc.1.21.1.pw.toml"
 hash = "3d463124d3ce398e88cbb7b027f437cc2170b0b700c5275c9ed9c961bcfc6126"
+metafile = true
+
+[[files]]
+file = "mods/createcovered-1.1.0.pw.toml"
+hash = "9d6572de3a47ba700b8875f28f9c87d0503d9ad8923ca3ba3b8fdbd81fc00bed"
 metafile = true
 
 [[files]]
@@ -867,8 +903,8 @@ hash = "b722fc967d9efc4ea2e7560554b116da2fa61de72751a972abb1844dd4ecbe79"
 metafile = true
 
 [[files]]
-file = "mods/douknowdey-1.0.5.pw.toml"
-hash = "4268dbf7a8fc76bbce7f45feee859c2423021ffec2d2a3e8d623143e79f6ef47"
+file = "mods/douknowdey-1.0.7.pw.toml"
+hash = "ea729f5267f42e0b695ab071df7c6ea971096e05377228b7395f8d65c1e12e93"
 metafile = true
 
 [[files]]
@@ -894,6 +930,11 @@ metafile = true
 [[files]]
 file = "mods/emi-1.1.24+1.21.1+neoforge.pw.toml"
 hash = "4864fa4e600834e34fea9ea443b8ebf0c8f9505836aba965df41700fc05e8540"
+metafile = true
+
+[[files]]
+file = "mods/emi-quickindex-1.21.1-neoforge-1.0.0.pw.toml"
+hash = "c995375250bbbe6d023fd13cc87104be6bb6581aba86886a0d27df0ce7dee882"
 metafile = true
 
 [[files]]
@@ -967,8 +1008,8 @@ hash = "b0973fad5001964248b8b6350659b39cd29e416c285d7efa7c750d7a59dd694c"
 metafile = true
 
 [[files]]
-file = "mods/extremesoundmuffler-3.57_neoforge-1.21.pw.toml"
-hash = "e55f6ea66b9e6d7b076bdeb281c9137fdce1ef4d12226a8f5ca31bf4b8b220a6"
+file = "mods/extremesoundmuffler-4.07_neoforge-1.21.1.pw.toml"
+hash = "ae92d0f41ce17236a43402fe8ecda323abfb60d1f1bcd28e58a342fbb936ad4d"
 metafile = true
 
 [[files]]
@@ -1047,8 +1088,8 @@ hash = "5c7a2fc38cd699f07dadead0eb2936aa74838629c7b91c2be07f0eb5297afa76"
 metafile = true
 
 [[files]]
-file = "mods/gadgets-and-gizmos-bundled-2.1.3.pw.toml"
-hash = "a028830612280a5b9ec00e5b3e721aec0726167ab4dbd2b6f53180aa641a34b9"
+file = "mods/gadgets-and-gizmos-bundled-2.2.2.pw.toml"
+hash = "08080aab338c2bd89ea4ba3d84b77cbd4336035831d02839c9dfba94f991d9d7"
 metafile = true
 
 [[files]]
@@ -1152,8 +1193,8 @@ hash = "4e049a85722db8720f832e6e6379a5b5eb0789aec2b66c19920e562f7c64410c"
 metafile = true
 
 [[files]]
-file = "mods/jade-1.21.1-neoforge-15.10.6.pw.toml"
-hash = "bb6ea850abf7d2f899296ff17e0f748f438d9f77e2c77db6bdc4603b16cd2a39"
+file = "mods/jade-1.21.1-neoforge-15.11.0.pw.toml"
+hash = "cf6f65f0d7c0c7dec7ce2b3aea2b30aa9d6629bc44d20b3d208528dc24bef1fd"
 metafile = true
 
 [[files]]
@@ -1164,6 +1205,11 @@ metafile = true
 [[files]]
 file = "mods/jei-1.21.1-neoforge-19.76.1.484.pw.toml"
 hash = "a5d932e7fd78fd33d1e30282427b726561c3b6dc75aef417a9adb5295fa6ff28"
+metafile = true
+
+[[files]]
+file = "mods/jeioptimizations-1.0.5-1.21.1-neoforge.pw.toml"
+hash = "68157e5c388d6271b2aeb8b2c9a9de05023862366c0316a1727da215599402fb"
 metafile = true
 
 [[files]]
@@ -1202,23 +1248,23 @@ hash = "b10be8497c5a5d80de93ae21cab1e80dc88f3799433dc8a2ae5518e76b0f17fb"
 metafile = true
 
 [[files]]
-file = "mods/letmedespawn-1.21.x-neoforge-1.5.0.pw.toml"
-hash = "849ca7fdc524bec026516366d888435970b227ecd92cb0d19a31a3f118312511"
+file = "mods/letmedespawn-neoforge-1.21.1-1.26.11.1.pw.toml"
+hash = "e922d8675ed6685f17457e55fb580c89f4a7a1c436b3bf19a280c71649028022"
 metafile = true
 
 [[files]]
-file = "mods/lets_do_create_compat-1.0.1-neoforge-1.21.1.pw.toml"
-hash = "790abd00a07c737e992a69921b512ebfcdefab1569e8cf278b0005b11755d1a5"
+file = "mods/lets_do_create_compat-1.2.0-neoforge-1.21.1.pw.toml"
+hash = "f95a6b75f72c24d27dcd8ec76d6ca6969e40fc64ecc3e2985702423f75658011"
 metafile = true
 
 [[files]]
-file = "mods/letsdo-brewery-neoforge-2.1.14.pw.toml"
-hash = "98ded36a66b1d903edc1b0272a356fe1e2774095e2be4a1129d616cd844b7e30"
+file = "mods/letsdo-brewery-neoforge-2.1.15.pw.toml"
+hash = "3e1398f40e04b546dc5510facf5ac225b0d17591cd0cd64ac08e87a4d69afc36"
 metafile = true
 
 [[files]]
-file = "mods/letsdo-farm_and_charm-neoforge-1.1.30.pw.toml"
-hash = "f64cbc49340578b9c3041cb8d587cb3d582dcd82000a8d795195c22119aff00d"
+file = "mods/letsdo-farm_and_charm-neoforge-1.1.31.pw.toml"
+hash = "4e56515ce8a7bd32c5271785ec88f708ba5d0b0ff08b43ee29ac67bffaef2ca5"
 metafile = true
 
 [[files]]
@@ -1317,8 +1363,8 @@ hash = "50cc5e3ac820298fd0f07a47389ed530234e0cad851109f45760b181911544a2"
 metafile = true
 
 [[files]]
-file = "mods/minevegas-casino-neoforge-1.21.1-1.1.2.pw.toml"
-hash = "c59b8776011abd8e0316d852a4febcda91e88c969c7c26fc1cceeacf1460acd1"
+file = "mods/minevegas-casino-neoforge-1.21.1-1.1.5.pw.toml"
+hash = "358244d407f8b20410c436138c3de3b815544638d1233afac39bb9750fd0025a"
 metafile = true
 
 [[files]]
@@ -1332,8 +1378,8 @@ hash = "e3a9f0023c115a7b103a38338b2ca52885cf91dcb6fa0f7876b9b75c794e337d"
 metafile = true
 
 [[files]]
-file = "mods/modonomicon-1.21.1-neoforge-1.120.4.pw.toml"
-hash = "e2f56ab878e48afea4b5e6b1642cc216f94994bdccd119bc4bc52ca19e556896"
+file = "mods/modonomicon-1.21.1-neoforge-1.123.3.pw.toml"
+hash = "f94a0043ae40b8ed2921cb710232aec95236cb668900122192cba83996b3e3f6"
 metafile = true
 
 [[files]]
@@ -1432,13 +1478,13 @@ hash = "c643e54c8bbf46bad92fe74987f81532608e83bf40737a7b0d6632f8f06a9f72"
 metafile = true
 
 [[files]]
-file = "mods/oh-the-biomes-weve-gone-neoforge-2.6.0.pw.toml"
-hash = "e8d1585758da51c59e6dcc484f36e4a7344450de40d777dd8271bae8c3b178c7"
+file = "mods/oh-the-biomes-weve-gone-neoforge-2.6.4.pw.toml"
+hash = "055a998f9113aa33e5935bcd904499480c7561944bffabe173fb253a7c7e9ad6"
 metafile = true
 
 [[files]]
-file = "mods/oh-the-trees-youll-grow-neoforge-1.21.1-5.3.2.pw.toml"
-hash = "c7d16f122332185b98eb388c85c14055ae95ff6189f2351c0508904750fed435"
+file = "mods/oh-the-trees-youll-grow-neoforge-1.21.1-5.3.6.pw.toml"
+hash = "c84898ef52a62432e132f1505a449e06b44491168e23af568a6a9472988d5699"
 metafile = true
 
 [[files]]
@@ -1482,8 +1528,8 @@ hash = "b0b1a754c351e4aeedadb1c294716185a430157e0b1ad86283f4aa495c5a91a5"
 metafile = true
 
 [[files]]
-file = "mods/pipeorgans-0.9.2.1+1.21.1.pw.toml"
-hash = "15a6889a9f52071390371d0c86919b8f8e9eda560de16aa93367bd2e9236af57"
+file = "mods/pipeorgans-0.9.2.2+1.21.1.pw.toml"
+hash = "7f1a4855fe5325b170aa3bdf40cb18f692d76a106580b967b425b721cbcc815f"
 metafile = true
 
 [[files]]
@@ -1507,8 +1553,8 @@ hash = "6414c5b5ddac9b5afa709423de62bc37fadca7dc0bb0336ec97563f843898931"
 metafile = true
 
 [[files]]
-file = "mods/pocket-0.40.2.pw.toml"
-hash = "8c3a3f528f4bcec2fd2bfca6177d532d7389bdc211651ae0dc4649a9e4ee059f"
+file = "mods/pocket-0.40.8.pw.toml"
+hash = "246dd85364d95f0a5574fe594e03db631229a131e9822e5cfa4aa3a93d22be6b"
 metafile = true
 
 [[files]]
@@ -1534,6 +1580,11 @@ metafile = true
 [[files]]
 file = "mods/puzzleslib-v21.1.52-1.21.1-neoforge.pw.toml"
 hash = "deb8b7d5a8ce69d29252daba8688ba494bd68dafbfd9a909a03dd1a4a569cafc"
+metafile = true
+
+[[files]]
+file = "mods/pym-0.8.5.pw.toml"
+hash = "7fb68e53c01d526c219eefcc2a4831fa0b357bb78afd157185302cd91191098e"
 metafile = true
 
 [[files]]
@@ -1594,6 +1645,11 @@ metafile = true
 [[files]]
 file = "mods/rocketnautics_addon-1.0.0.pw.toml"
 hash = "6bea3375122978b7fe2c18e740679ebf0cefa7d4d13ad6d5d0449be85a9ee1dc"
+metafile = true
+
+[[files]]
+file = "mods/ruminate-0.7.1.pw.toml"
+hash = "a7d22fffd314833df4d3cdda366f44286536e7edde517f1cac118c6fd12424e6"
 metafile = true
 
 [[files]]
@@ -1697,13 +1753,18 @@ hash = "1cb49fedcaefcdab39a4d8905da293c7e036a10eba4a67163644ba5dfcc238b3"
 metafile = true
 
 [[files]]
-file = "mods/spectrum-1.13.0-1.21.1-neo.pw.toml"
-hash = "8c76f932b5c539cb8dcdb42976a132e480dff1ee8253dfee5e8f47e73904ef6b"
+file = "mods/spectrum-1.13.1-1.21.1-neo.pw.toml"
+hash = "7a0b0a10a1b7c66ad05e7da6928719ea3cfb09bb7e8395d4bd451f4bafd63d01"
 metafile = true
 
 [[files]]
 file = "mods/speedwheelmod-neoforge-1.21.1.1.pw.toml"
 hash = "7c24262361b241084790e5b29752acd01e40a196dc0267e2dd0f2e06c26d237e"
+metafile = true
+
+[[files]]
+file = "mods/sta-0.7.0.pw.toml"
+hash = "ceb1e7109f4873b6a36c822e49bcf4d264a1063f29c032308c965e15975b2d68"
 metafile = true
 
 [[files]]
