@@ -1,0 +1,16 @@
+name = "Create: Covered"
+filename = "createcovered-1.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/HcNVSR4n/versions/JV5NnNF8/createcovered-1.1.0.jar"
+hash-format = "sha512"
+hash = "b5b38680bffa04b0f0753d86b5f779eeef652f90665e3fbc86567a20d9fd8d0b07d75387933bceed3f1811b685f1307b036b27ec4bc294c82b8512f4a5cb8038"
+
+[update.modrinth]
+mod-id = "HcNVSR4n"
+version = "JV5NnNF8"
+
+[update.curseforge]
+project-id = 1612810
+file-id = 9307074

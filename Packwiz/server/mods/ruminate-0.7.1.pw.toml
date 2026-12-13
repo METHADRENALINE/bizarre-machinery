@@ -1,0 +1,12 @@
+name = "Ruminate"
+filename = "ruminate-0.7.1.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "2981338574"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1867567
+file-id = 10248201

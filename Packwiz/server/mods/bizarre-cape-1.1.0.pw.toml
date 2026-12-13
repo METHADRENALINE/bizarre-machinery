@@ -1,0 +1,8 @@
+name = "Bizarre Cape"
+filename = "bizarre-cape-1.1.0.jar"
+side = "server"
+
+[download]
+url = "https://github.com/Rudator/Bizzare-cape/releases/download/v1.1.0/bizarre-cape-1.1.0.jar"
+hash-format = "sha256"
+hash = "187fdd50d8efdfe23457e6a8e985076a8e6595cd6000be740ef8913cb74c9d04"

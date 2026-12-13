@@ -1,0 +1,12 @@
+name = "Create: Chipped"
+filename = "create_chipped-1.2.0-neoforge-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "murmur2"
+hash = "3003246494"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 1321045
+file-id = 7985040

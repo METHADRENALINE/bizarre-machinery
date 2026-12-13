@@ -1,0 +1,16 @@
+name = "Spectrum"
+filename = "spectrum-1.13.1-1.21.1-neo.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3rc31Hgo/versions/SFAcr6AP/spectrum-1.13.1-1.21.1-neo.jar"
+hash-format = "sha512"
+hash = "2fc8fa2dbf17faa9896de2913e133301f3e1337921baf3a5679a2d1508e87726ba5fe2db94831af929e92587f9b2baedfd0441590c0cec81a8940386d3e353cb"
+
+[update.modrinth]
+mod-id = "3rc31Hgo"
+version = "SFAcr6AP"
+
+[update.curseforge]
+project-id = 556967
+file-id = 10079079

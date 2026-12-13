@@ -1,5 +1,53 @@
 # Bizarre Machinery changelog
 
+### 1.7.0-alpha
+
+2026-12-13
+
+- Bizarre Cape replaces the KubeJS backtank slot and accepts both copper and netherite backtanks and Tentacle Rigs
+- Do U Know De Y fixes players being ejected from seats on Sable objects when entering Astral
+- Fixed Ukrainian translations for Traveler's Titles
+
+### Added
+
+MODS
+
+- ComputerCraft CEE Addon 1.0.43 (build 86f9ab3)
+- Create: Chipped 1.2.0
+- Create Control Panels 0.3.0
+- Create: Covered 1.1.0
+- Create: Split The Atom 0.7.0
+- Dungeon Config 1.26.11.1 (bundled with Almanac)
+- EMI QuickIndex 1.0.0
+- JEI/EMI Optimizations 1.0.5
+- Pym 0.8.5
+- Ruminate 0.7.1
+
+### Updated
+
+MODS
+
+- Almanac 1.5.2 → 1.26.11.1
+- Bizarre Cape 1.0.0 → 1.1.0
+- Create Aeronautics: Gadgets & Gizmos 2.1.3 → 2.2.2
+- Create: Connected 1.3.2 → 1.3.4
+- Create Cosmonautics 26.08.307 → 26.12.310
+- Create: Pocket Sized 0.40.2 → 0.40.8
+- Create: Sound of Steam 0.9.2.1 → 0.9.2.2
+- Do U Know De Y 1.0.5 → 1.0.7
+- Extreme Sound Muffler 3.57 → 4.07
+- Jade 15.10.6 → 15.11.0
+- Let Me Despawn 1.5.0 → 1.26.11.1
+- Let's Do: Brewery – Farm & Charm Compat 2.1.14 → 2.1.15
+- Let's Do: Create Compat 1.0.1 → 1.2.0
+- Let's Do: Farm & Charm 1.1.30 → 1.1.31
+- MineVegas Casino 1.1.2 → 1.1.5
+- Modonomicon 1.120.4 → 1.123.3
+- Oh The Biomes We've Gone 2.6.0 → 2.6.4
+- Oh The Trees You'll Grow 5.3.2 → 5.3.6
+- Shattered Islands 1.0.0 → 1.0.1
+- Spectrum 1.13.0 → 1.13.1
+
 ### 1.6.0-alpha
 
 2026-12-06

@@ -1,12 +1,12 @@
 name = "Bizarre Machinery Client"
 author = "METHADRENALINE Group"
-version = "1.6.0-alpha"
+version = "1.7.0-alpha"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "dde067012ab254fd726d614152ad326ee10f28a7479db5eff9a70dc214309111"
+hash = "dd49d5f1bbd697376e91522100d258aa73013c038128dc3c966be15f05091318"
 
 [versions]
 minecraft = "1.21.1"

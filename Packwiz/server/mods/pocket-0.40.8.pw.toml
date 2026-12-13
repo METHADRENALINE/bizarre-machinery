@@ -1,0 +1,16 @@
+name = "Create: Pocket Sized"
+filename = "pocket-0.40.8.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/KbwNRCY7/versions/599Dm6Mg/pocket-0.40.8.jar"
+hash-format = "sha512"
+hash = "7a369eba4a83d7bfe9afad1d5e5157db77d14ebbe9beb5bb5f888696b9c90020ea101042aad57aec8a9f9a63c6559fc693302f58978ce718e393605c0f6017e7"
+
+[update.modrinth]
+mod-id = "KbwNRCY7"
+version = "599Dm6Mg"
+
+[update.curseforge]
+project-id = 1672138
+file-id = 10238217

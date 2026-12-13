@@ -1,10 +1,10 @@
 {
-  "archive": "https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.6.0-alpha",
+  "archive": "https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.7.0-alpha",
   "files": [
     {
-      "path": "mods/bizarre-cape-1.0.0.jar",
-      "entry": "minecraft/mods/bizarre-cape-1.0.0.jar",
-      "sha256": "b520b7e56f0b34f9586b38f05407906dc0cab3a7e13647f04754ab76cf6b2385"
+      "path": "mods/computercraft_cee_addon-1.0.0+86f9ab3.jar",
+      "entry": "minecraft/mods/computercraft_cee_addon-1.0.0+86f9ab3.jar",
+      "sha256": "3a801a8686c197fc2671911e374c2de0c54b2cb302d8cabb24066682baaea56e"
     },
     {
       "path": "mods/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-42.jar",
@@ -17,9 +17,9 @@
       "sha256": "4be89c91385ffaecb5a0cc405d644dc7387c6f05705630b26df333a226ffae08"
     },
     {
-      "path": "mods/shatteredislands-1.0.0.jar",
-      "entry": "minecraft/mods/shatteredislands-1.0.0.jar",
-      "sha256": "bc4e3e1d05e17910f63f3c4fd532f415292f184f52ce61adc3076e8b3681fc78"
+      "path": "mods/shatteredislands-1.0.1.jar",
+      "entry": "minecraft/mods/shatteredislands-1.0.1.jar",
+      "sha256": "9d5980e0b9174b326184b60b576106692418c23df74044c4f24040bbf2dffef2"
     },
     {
       "path": "icon.png",
