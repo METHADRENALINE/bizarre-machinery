@@ -41,10 +41,12 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 - Update Bizzare Cape<br>
   <sub>build can be requested from rudator</sub>
 - Update Shattered Islands<br>
-  <sub>will be provided before the update</sub>
+  <sub>build received</sub>
 
 ---
 
+- Add ComputerCraft CEE Addon<br>
+  <sub>adds CC: Tweaked computers, keyboards, monitors and speakers powered by Create: Electro Energetics</sub>
 - Add Create: Chipped<br>
   <sub>decorative block variations for create mod blocks [link](https://www.curseforge.com/minecraft/mc-mods/create-chipped)</sub>
 - Add Create: Covered<br>
@@ -75,8 +77,8 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 
 - Turn off the Create Aeronautics: Gadgets & Gizmos update popup<br>
   <sub>config/gadgetsngizmos/versioned_popups.json</sub>
-- Turn off Split The Atom GPU load warning<br>
-  <sub>copy sta-visuals-prompt-seen from the config folder to the default config after the first login</sub>
+- Keep the Create: Split The Atom GPU load warning enabled<br>
+  <sub>players may experience FPS drops</sub>
 
 ## Server
 
