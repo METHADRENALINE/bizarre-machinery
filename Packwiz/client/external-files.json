@@ -1,6 +1,11 @@
 {
-  "archive": "https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.7.0-alpha",
+  "archive": "https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.7.1-alpha",
   "files": [
+    {
+      "path": "mods/bizzare_modfixes_&_configs-1.0.0.jar",
+      "entry": "minecraft/mods/bizzare_modfixes_&_configs-1.0.0.jar",
+      "sha256": "5f780b8cc00afcdbaa89d0972babc58bf85db96110255af639c29458f8486e01"
+    },
     {
       "path": "mods/computercraft_cee_addon-1.0.0+86f9ab3.jar",
       "entry": "minecraft/mods/computercraft_cee_addon-1.0.0+86f9ab3.jar",
