@@ -27,9 +27,9 @@
 
 | Launcher | Import file |
 | --- | --- |
-| Prism Launcher | [Prism ZIP](https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.7.0-alpha) |
-| Modrinth App | [Modrinth pack](https://adrenaline.sytes.net/bizarre-machinery/downloads/modrinth-1.7.0-alpha) |
-| CurseForge App | [CurseForge ZIP](https://adrenaline.sytes.net/bizarre-machinery/downloads/curseforge-1.7.0-alpha) |
+| Prism Launcher | [Prism ZIP](https://adrenaline.sytes.net/bizarre-machinery/downloads/prism-1.7.1-alpha) |
+| Modrinth App | [Modrinth pack](https://adrenaline.sytes.net/bizarre-machinery/downloads/modrinth-1.7.1-alpha) |
+| CurseForge App | [CurseForge ZIP](https://adrenaline.sytes.net/bizarre-machinery/downloads/curseforge-1.7.1-alpha) |
 
 ## Server Setup
 

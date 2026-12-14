@@ -1,5 +1,20 @@
 # Bizarre Machinery changelog
 
+### 1.7.1-alpha
+
+2026-12-14
+
+- More Create addon blocks can now be covered
+- Right-click with a wrench to rotate a cover or sneak and right-click to remove it
+- Sneak while placing buttons, torches, levers or gauges to use them as covers
+- EMI skips outdated search requests when you type quickly
+
+### Added
+
+MODS
+
+- Bizzare Modfixes & Configs 1.0.0
+
 ### 1.7.0-alpha
 
 2026-12-13

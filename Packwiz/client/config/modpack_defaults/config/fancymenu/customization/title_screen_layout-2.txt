@@ -9,7 +9,7 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = true
   layout_index = 0
-  custom_menu_title = Bizarre Machinery 1.7.0 Alpha
+  custom_menu_title = Bizarre Machinery 1.7.1 Alpha
   [loading_requirement_container_meta:b910cd9c-7982-4da7-9b17-e94af9ecefcf-1786414044045] = [groups:][instances:]
 }
 
@@ -415,7 +415,7 @@ element {
 
 element {
   interactable = true
-  source = Bizarre Machinery 1.7.0 Alpha
+  source = Bizarre Machinery 1.7.1 Alpha
   source_mode = direct
   shadow = true
   enable_scrolling = false

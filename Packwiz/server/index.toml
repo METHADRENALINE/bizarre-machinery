@@ -6,7 +6,7 @@ hash = "6a57c0cdc7f8cd43920cf75ca4302231c3cf8a0b40b8e5f3cd8685ec78e10f6b"
 
 [[files]]
 file = "external-files.json"
-hash = "cd9978b8e4fa70585b31df7f6c55c604b7c9d9f4bb52036d63ae01e4e9c8fba5"
+hash = "0a3e762c91e5490146ca8a4fbc0e196d220215227d45a7f0f67e5eca0e985573"
 
 [[files]]
 file = "kubejs/assets/bizzare_machinery/lang/en_us.json"

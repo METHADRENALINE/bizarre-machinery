@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "Prism/instance.cfg"
-hash = "6bb2908c65f2360024608e2337541b9521af9dfdef4573c39c4a4790d5016b99"
+hash = "77da06fec95fe7ac9bc8f30a86aefb5a57fc22ca543682812b703a4b04f8e728"
 
 [[files]]
 file = "Prism/mmc-pack.json"
@@ -66,11 +66,11 @@ hash = "78fce879237727528acbd2b4f726e556bf0f97ce08d2d7d14447e3d1a0c6187f"
 
 [[files]]
 file = "config/modpack_defaults/config/fancymenu/customization/title_screen_layout-2.txt"
-hash = "002cde5b81cc4f321b93a1018dd16eb79b200a0be2d3a9e678821083599b5536"
+hash = "30da2e36eaac2af224156c2a3673d73d9a03d4b3395e7d65809513ae0bd98c65"
 
 [[files]]
 file = "config/modpack_defaults/config/fancymenu/customization/title_screen_layout.txt"
-hash = "ceae68a1e8d371a032edde1dfef5779bd6891b641e9d90bbb39b2bc5653f9d3f"
+hash = "99557a2f1781743c053b34134ed112938bbacb5871e0d796a0fcdebebe155a19"
 
 [[files]]
 file = "config/modpack_defaults/config/fancymenu/legacy_checklist.txt"
@@ -218,7 +218,7 @@ hash = "97209df4a0dc38235c6eb03fb537958ecd7e4dd080109d8c4543c0bbb8368e80"
 
 [[files]]
 file = "external-files.json"
-hash = "84fa2037d5783ca93f875827f47e17f78415091bd7a3ccdf8e60ab360fe3778a"
+hash = "50d8adff3f97ceb6b52054d8eb28ddd6079680747952d91c71ed1a52d207a40f"
 
 [[files]]
 file = "kubejs/assets/bizzare_machinery/lang/en_us.json"
