@@ -9,6 +9,7 @@ To propose a mod addition, replacement, or removal, use the [issue forms](https:
 ## General
 
 - [ ] Update [Do U Know De Y](https://github.com/wechirok/do-u-know-de-y)
+- [ ] Update [Shattered Islands](https://github.com/gastron001/shattered-islands)
 
 ## Client
 
